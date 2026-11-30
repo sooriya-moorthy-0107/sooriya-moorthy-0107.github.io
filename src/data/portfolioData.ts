@@ -16,6 +16,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
     email: "sooriyamoorthy0107@gmail.com",
     github: "https://github.com/sooriya-moorthy-0107",
     linkedin: "https://linkedin.com/in/sooriya-moorthy",
+    instagram: "https://instagram.com/sooriya_0107",
     resumeUrl: "/assets/Resume.pdf",
     photo: "/assets/images/my_photo.png",
     workstationPhoto: "/assets/images/workstation_candid_1776528868544.png"
@@ -60,21 +61,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       icon: "Code2",
       description: "Foundational syntaxes for high-performance computing, data logic, and systems.",
       skills: [
-        { name: "Python", level: "Expert", usage: "FastAPI backends, AI pipelines, algorithmic scripting" },
+        { name: "Python", level: "Expert", usage: "FastAPI backends, AI pipelines, algorithmic scripting", featured: true },
         { name: "Java", level: "Advanced", usage: "Object-oriented architectures, enterprise patterns, concurrency" },
         { name: "TypeScript / JS", level: "Advanced", usage: "Interactive frontend state, WebGL interfaces, modern APIs" },
         { name: "C / C++", level: "Proficient", usage: "Data structures, memory optimization, low-level algorithms" }
-      ]
-    },
-    {
-      title: "Interface & WebGL",
-      icon: "Layout",
-      description: "Crafting fluid, responsive, high-framerate digital user experiences.",
-      skills: [
-        { name: "React & Next.js", level: "Advanced", usage: "Component architecture, client-state orchestration, SSR" },
-        { name: "Tailwind CSS", level: "Expert", usage: "Custom design systems, responsive micro-animations, glassmorphism" },
-        { name: "Three.js / WebGL", level: "Intermediate", usage: "3D scene graphs, perspective transforms, dynamic shaders" },
-        { name: "Framer Motion", level: "Advanced", usage: "Physics-based gestures, scroll-linked triggers, smooth layouts" }
       ]
     },
     {
@@ -82,7 +72,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       icon: "Database",
       description: "Resilient server architecture, relational schema design, and asynchronous APIs.",
       skills: [
-        { name: "FastAPI", level: "Advanced", usage: "High-throughput asynchronous REST APIs & Webhook integrations" },
+        { name: "FastAPI", level: "Advanced", usage: "High-throughput asynchronous REST APIs & Webhook integrations", featured: true },
         { name: "PostgreSQL", level: "Advanced", usage: "Relational modeling, indexing, foreign keys, transaction locks" },
         { name: "Docker", level: "Proficient", usage: "Containerization, reproducible environments, service orchestration" },
         { name: "REST & WebSockets", level: "Advanced", usage: "Real-time bidirectional streams, schema validation" }
@@ -93,10 +83,21 @@ export const PORTFOLIO_DATA: PortfolioData = {
       icon: "Cloud",
       description: "Infrastructure provisioning, continuous delivery, and production deployments.",
       skills: [
-        { name: "AWS (EC2, S3, DynamoDB)", level: "Proficient", usage: "Cloud compute hosting, asset buckets, scalable persistence" },
+        { name: "AWS (EC2, S3, DynamoDB)", level: "Proficient", usage: "Cloud compute hosting, asset buckets, scalable persistence", featured: true },
         { name: "Git & GitHub Actions", level: "Advanced", usage: "Version control workflows, automated CI/CD pipelines" },
         { name: "Vercel & Cloudflare", level: "Advanced", usage: "Edge network delivery, custom domain DNS, automated SSL" },
         { name: "Agile & Jira", level: "Advanced", usage: "Sprint planning, user story mapping, quality assurance" }
+      ]
+    },
+    {
+      title: "Interface & WebGL",
+      icon: "Layout",
+      description: "Crafting fluid, responsive, high-framerate digital user experiences.",
+      skills: [
+        { name: "React & Next.js", level: "Advanced", usage: "Component architecture, client-state orchestration, SSR", featured: true },
+        { name: "Tailwind CSS", level: "Expert", usage: "Custom design systems, responsive micro-animations, glassmorphism" },
+        { name: "Three.js / WebGL", level: "Intermediate", usage: "3D scene graphs, perspective transforms, dynamic shaders" },
+        { name: "Framer Motion", level: "Advanced", usage: "Physics-based gestures, scroll-linked triggers, smooth layouts" }
       ]
     }
   ],

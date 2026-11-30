@@ -16,6 +16,7 @@ export interface SkillItem {
   name: string;
   level: string;
   usage: string;
+  featured?: boolean;
 }
 
 export interface SkillCategory {
@@ -39,6 +40,7 @@ export interface PortfolioProfile {
   email: string;
   github: string;
   linkedin: string;
+  instagram: string;
   resumeUrl: string;
   photo: string;
   workstationPhoto: string;

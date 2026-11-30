@@ -50,7 +50,9 @@ export default function QuoteSection() {
             <div className="relative overflow-hidden bg-slate-900">
               <img
                 src="/assets/images/personal/quote-photo.jpg"
-                alt="Sooriya Moorthy"
+                alt="Sooriya Moorthy — Software Engineer and RJ Somu at VIT Vellore"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full max-h-[380px] object-cover object-center filter contrast-110 group-hover:scale-105 transition-all duration-700"
                 onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
               />
@@ -79,14 +81,14 @@ export default function QuoteSection() {
               className="glass-panel p-4 sm:p-5 rounded-xl border border-cyan-500/15 hover:border-cyan-400/40 transition-all duration-300 hover:-translate-y-0.5 relative overflow-hidden group"
             >
               <div className="absolute top-0 right-0 w-16 h-16 bg-cyan-500/5 blur-xl pointer-events-none group-hover:bg-cyan-500/10 transition-all" />
-              
+
               {/* Quote mark */}
               <div className="text-cyan-400/30 font-mono text-5xl font-bold leading-none mb-2 select-none">"</div>
-              
+
               <p className="text-slate-200 text-xs sm:text-sm leading-relaxed font-sans mb-4 relative z-10">
                 {item.quote}
               </p>
-              
+
               <div className="border-t border-cyan-500/15 pt-3">
                 <div className="font-mono text-xs text-cyan-300 font-bold">{item.author}</div>
                 <div className="font-mono text-[10px] text-slate-500 mt-0.5">{item.role}</div>

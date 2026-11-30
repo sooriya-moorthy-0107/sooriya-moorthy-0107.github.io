@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  CheckCircle, 
-  X, 
-  Maximize2, 
+import {
+  CheckCircle,
+  X,
+  Maximize2,
   ArrowUpRight
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
@@ -22,7 +22,7 @@ export default function ChapterArtifacts() {
 
   return (
     <section id="artifacts" className="relative min-h-screen py-20 sm:py-24 px-4 max-w-6xl mx-auto z-10 w-full overflow-hidden">
-      
+
       {/* Chapter Marker Header */}
       <div className="flex flex-col items-center text-center mb-12 sm:mb-16">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-400 text-xs font-mono tracking-widest mb-3">
@@ -43,11 +43,10 @@ export default function ChapterArtifacts() {
               key={cat}
               type="button"
               onClick={() => setSelectedCategory(cat)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-mono transition-all duration-200 cursor-pointer ${
-                selectedCategory === cat
+              className={`px-3.5 py-1.5 rounded-full text-xs font-mono transition-all duration-200 cursor-pointer ${selectedCategory === cat
                   ? 'bg-cyan-400 text-black font-bold shadow-[0_0_15px_rgba(0,240,255,0.4)]'
                   : 'bg-slate-900/80 text-slate-400 hover:text-cyan-300 border border-slate-800'
-              }`}
+                }`}
             >
               {cat}
             </button>
@@ -70,7 +69,9 @@ export default function ChapterArtifacts() {
             <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 border-b border-cyan-500/20">
               <img
                 src={project.image}
-                alt={project.title}
+                alt={`${project.title} — ${project.subtitle} (${project.architecture.join(', ')})`}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover filter contrast-110 group-hover:scale-105 transition-transform duration-700"
                 onError={(e) => {
                   (e.target as HTMLElement).style.display = 'none';
@@ -157,6 +158,42 @@ export default function ChapterArtifacts() {
           </motion.div>
         ))}
       </div>
+
+      {/* Visit More Projects CTA Button Diverting to GitHub */}
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+        className="mt-12 sm:mt-16 flex flex-col items-center text-center w-full"
+      >
+        <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-cyan-500/30 max-w-2xl w-full flex flex-col sm:flex-row items-center justify-between gap-5 relative overflow-hidden shadow-[0_0_30px_rgba(0,240,255,0.1)]">
+          <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/10 blur-2xl pointer-events-none" />
+          
+          <div className="text-center sm:text-left">
+            <span className="text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-widest block mb-1">
+              OPEN SOURCE & REPOSITORY INDEX
+            </span>
+            <h4 className="text-lg sm:text-xl font-bold font-mono text-white">
+              Looking for more architectures?
+            </h4>
+            <p className="text-xs text-slate-400 mt-1 max-w-md">
+              Explore additional software repositories, CLI utilities, and algorithmic experiments on GitHub.
+            </p>
+          </div>
+
+          <a
+            href={PORTFOLIO_DATA.profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-mono font-bold text-xs sm:text-sm hover:brightness-110 shadow-[0_0_20px_rgba(0,240,255,0.4)] transition-all hover:scale-105 shrink-0 cursor-pointer group"
+          >
+            <GithubIcon className="w-4 h-4 transition-transform group-hover:rotate-12" />
+            <span>Visit More on GitHub</span>
+            <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </a>
+        </div>
+      </motion.div>
 
       {/* Blueprint Specification Modal */}
       <AnimatePresence>

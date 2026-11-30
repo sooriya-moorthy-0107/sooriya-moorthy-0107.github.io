@@ -1,16 +1,17 @@
 import React, { useState, useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
-import { 
-  Radio, 
-  Download, 
-  RotateCw, 
-  ChevronDown, 
-  ShieldCheck, 
+import {
+  Radio,
+  Download,
+  RotateCw,
+  ChevronDown,
+  ShieldCheck,
   MapPin,
   Sparkles
 } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './Icons';
+import { GithubIcon, LinkedinIcon, InstagramIcon } from './Icons';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
+import CyberWitch3D from './CyberWitch3D';
 
 interface VisitingCardHeroProps {
   onScrollToChapters: () => void;
@@ -64,7 +65,7 @@ export default function VisitingCardHero({ onScrollToChapters, onReplayIntro }: 
 
   return (
     <section id="hero" className="relative min-h-[95vh] w-full max-w-full flex flex-col items-center justify-between py-16 sm:py-20 px-3 sm:px-6 z-10 overflow-hidden">
-      
+
       {/* Top Banner Navigation Link */}
       <div className="w-full max-w-4xl flex items-center justify-between text-xs font-mono text-cyan-400/80 border-b border-cyan-500/20 pb-3 pt-2">
         <div className="flex items-center gap-2 truncate pr-2">
@@ -89,9 +90,19 @@ export default function VisitingCardHero({ onScrollToChapters, onReplayIntro }: 
 
       {/* Main 3D Card Stage */}
       <div className="my-auto w-full max-w-full flex flex-col items-center justify-center py-6 sm:py-8 overflow-hidden">
-        
+
         {/* Subtle background glow anchor */}
         <div className="absolute w-[300px] sm:w-[500px] h-[300px] sm:h-[350px] bg-gradient-to-tr from-cyan-600/15 via-blue-600/20 to-purple-600/10 blur-[80px] rounded-full pointer-events-none" />
+
+        {/* Cyber Witch Lokah v2.0 — 3D holographic companion beside the card */}
+        <motion.div
+          className="absolute left-2 sm:left-[3%] lg:left-[8%] top-1/2 -translate-y-[55%] z-0 hidden md:flex flex-col items-center pointer-events-auto select-none"
+          initial={{ opacity: 0, x: -50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 1, delay: 0.4 }}
+        >
+          <CyberWitch3D size="sm" />
+        </motion.div>
 
         {/* 3D Perspective Card Container */}
         <div
@@ -131,9 +142,8 @@ export default function VisitingCardHero({ onScrollToChapters, onReplayIntro }: 
                   WebkitBackfaceVisibility: 'hidden',
                   transform: 'rotateY(0deg)',
                 }}
-                className={`absolute inset-0 w-full h-full rounded-2xl bg-gradient-to-br from-[#0c162e]/98 via-[#070e20]/98 to-[#040813] p-5 sm:p-7 flex flex-col justify-between transition-all duration-300 ${
-                  isFlipped ? 'pointer-events-none opacity-0 z-0' : 'pointer-events-auto opacity-100 z-10'
-                }`}
+                className={`absolute inset-0 w-full h-full rounded-2xl bg-gradient-to-br from-[#0c162e]/98 via-[#070e20]/98 to-[#040813] p-5 sm:p-7 flex flex-col justify-between transition-all duration-300 ${isFlipped ? 'pointer-events-none opacity-0 z-0' : 'pointer-events-auto opacity-100 z-10'
+                  }`}
               >
                 {/* Subtle circuit lines overlay */}
                 <div className="absolute inset-0 cyber-grid opacity-20 pointer-events-none" />
@@ -187,7 +197,6 @@ export default function VisitingCardHero({ onScrollToChapters, onReplayIntro }: 
                 <div className="relative z-10 my-2" style={{ transform: 'translateZ(20px)' }}>
                   <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-white font-mono flex flex-wrap items-center gap-1.5 sm:gap-2">
                     <span>SOORIYA MOORTHY</span>
-                    <span className="text-cyan-400 font-normal">PONNANGAI</span>
                   </h1>
                   <div className="text-[11px] sm:text-xs font-mono text-cyan-300 font-semibold tracking-wider mt-1 flex flex-wrap items-center gap-1.5">
                     <span>SOFTWARE ENGINEER</span>
@@ -243,21 +252,24 @@ export default function VisitingCardHero({ onScrollToChapters, onReplayIntro }: 
                 </div>
               </div>
 
-              {/* BACK FACE OF THE VISITING CARD (ARCHITECTURAL SPECS) */}
+              {/* BACK FACE OF THE VISITING CARD (ARCHITECTURAL SPECS & SOCIAL IDS) */}
               <div
                 style={{
                   backfaceVisibility: 'hidden',
                   WebkitBackfaceVisibility: 'hidden',
                   transform: 'rotateY(180deg)',
                 }}
-                className={`absolute inset-0 w-full h-full rounded-2xl bg-gradient-to-br from-[#070e20] via-[#050b1a] to-[#02050e] p-5 sm:p-7 flex flex-col justify-between border border-cyan-400/40 transition-all duration-300 ${
-                  isFlipped ? 'pointer-events-auto opacity-100 z-10' : 'pointer-events-none opacity-0 z-0'
-                }`}
+                className={`absolute inset-0 w-full h-full rounded-2xl bg-gradient-to-br from-[#0c162e]/98 via-[#070e20]/98 to-[#040813] p-5 sm:p-6 flex flex-col justify-between border border-cyan-400/40 shadow-[0_15px_40px_rgba(0,0,0,0.8)] transition-all duration-300 ${isFlipped ? 'pointer-events-auto opacity-100 z-10' : 'pointer-events-none opacity-0 z-0'
+                  }`}
               >
+                {/* Subtle circuit pattern */}
+                <div className="absolute inset-0 cyber-grid opacity-15 pointer-events-none" />
+
+                {/* Top Bar */}
                 <div className="relative z-10 flex items-center justify-between border-b border-cyan-500/20 pb-2.5">
                   <div className="flex items-center gap-2 text-xs font-mono text-cyan-400">
                     <ShieldCheck className="w-4 h-4 text-cyan-400 shrink-0" />
-                    <span className="truncate">ARCHITECTURAL DOSSIER // SPECS</span>
+                    <span className="truncate font-semibold tracking-wide">DIGITAL DOSSIER // VERIFIED IDENTITIES</span>
                   </div>
                   <button
                     type="button"
@@ -265,35 +277,119 @@ export default function VisitingCardHero({ onScrollToChapters, onReplayIntro }: 
                       e.stopPropagation();
                       handleToggleFlip();
                     }}
-                    className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-cyan-950/80 border border-cyan-400/60 text-cyan-300 hover:text-white text-xs font-mono cursor-pointer active:scale-95 touch-manipulation shadow-[0_0_12px_rgba(0,240,255,0.3)] shrink-0"
+                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-950/80 border border-cyan-400/60 text-cyan-300 hover:text-white text-xs font-mono cursor-pointer active:scale-95 touch-manipulation shadow-[0_0_12px_rgba(0,240,255,0.3)] shrink-0"
                   >
                     <RotateCw className="w-3 h-3" />
                     <span>FRONT</span>
                   </button>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 sm:gap-3 my-2 text-[11px] sm:text-xs font-mono">
-                  <div className="p-2 sm:p-2.5 rounded-lg bg-slate-900/60 border border-cyan-500/20">
-                    <div className="text-cyan-400 font-bold mb-0.5 text-[10px]">CORE DISCIPLINE</div>
-                    <div className="text-slate-300 text-[11px]">Software Architecture & SQA</div>
+                {/* Direct Social Identities Section */}
+                <div className="relative z-10 my-1 space-y-1.5">
+                  <div className="text-[10px] font-mono text-cyan-300 font-semibold tracking-wider flex items-center gap-1.5">
+                    <Sparkles className="w-3 h-3 text-cyan-400" />
+                    <span>DIRECT NETWORK CHANNELS & PROFILES</span>
                   </div>
-                  <div className="p-2 sm:p-2.5 rounded-lg bg-slate-900/60 border border-cyan-500/20">
-                    <div className="text-cyan-400 font-bold mb-0.5 text-[10px]">BROADCAST OPS</div>
-                    <div className="text-slate-300 text-[11px]">RJ SOMU @ 90.8 MHz Console</div>
-                  </div>
-                  <div className="p-2 sm:p-2.5 rounded-lg bg-slate-900/60 border border-cyan-500/20">
-                    <div className="text-cyan-400 font-bold mb-0.5 text-[10px]">ENTERPRISE POS</div>
-                    <div className="text-slate-300 text-[11px]">FastAPI + PostgreSQL + Docker</div>
-                  </div>
-                  <div className="p-2 sm:p-2.5 rounded-lg bg-slate-900/60 border border-cyan-500/20">
-                    <div className="text-cyan-400 font-bold mb-0.5 text-[10px]">AI PIPELINES</div>
-                    <div className="text-slate-300 text-[11px]">Yap-To-Tale Story Engine</div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                    {/* LinkedIn */}
+                    <a
+                      href={PORTFOLIO_DATA.profile.linkedin}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="p-2 sm:p-2.5 rounded-xl bg-blue-950/40 border border-blue-500/30 hover:border-blue-400 hover:bg-blue-900/40 text-blue-200 transition-all flex items-center gap-2.5 group shadow-[0_0_10px_rgba(59,130,246,0.15)]"
+                    >
+                      <div className="p-1.5 rounded-lg bg-blue-500/20 text-cyan-300 group-hover:scale-110 transition-transform">
+                        <LinkedinIcon className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0">
+                        <span className="text-[9px] font-mono text-blue-300/80 block uppercase tracking-wider">LinkedIn</span>
+                        <span className="text-[11px] font-mono font-semibold text-white truncate block">
+                          sooriya-moorthy
+                        </span>
+                      </div>
+                    </a>
+
+                    {/* GitHub */}
+                    <a
+                      href={PORTFOLIO_DATA.profile.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="p-2 sm:p-2.5 rounded-xl bg-slate-900/60 border border-cyan-500/30 hover:border-cyan-400 hover:bg-cyan-950/40 text-slate-200 transition-all flex items-center gap-2.5 group shadow-[0_0_10px_rgba(0,240,255,0.15)]"
+                    >
+                      <div className="p-1.5 rounded-lg bg-cyan-500/20 text-cyan-300 group-hover:scale-110 transition-transform">
+                        <GithubIcon className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0">
+                        <span className="text-[9px] font-mono text-cyan-300/80 block uppercase tracking-wider">GitHub</span>
+                        <span className="text-[11px] font-mono font-semibold text-white truncate block">
+                          sooriya-moorthy-0107
+                        </span>
+                      </div>
+                    </a>
+
+                    {/* Instagram */}
+                    <a
+                      href={PORTFOLIO_DATA.profile.instagram}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="p-2 sm:p-2.5 rounded-xl bg-pink-950/40 border border-pink-500/30 hover:border-pink-400 hover:bg-pink-900/40 text-pink-200 transition-all flex items-center gap-2.5 group shadow-[0_0_10px_rgba(236,72,153,0.15)]"
+                    >
+                      <div className="p-1.5 rounded-lg bg-pink-500/20 text-pink-300 group-hover:scale-110 transition-transform">
+                        <InstagramIcon className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0">
+                        <span className="text-[9px] font-mono text-pink-300/80 block uppercase tracking-wider">Instagram</span>
+                        <span className="text-[11px] font-mono font-semibold text-white truncate block">
+                          @sooriya_0107
+                        </span>
+                      </div>
+                    </a>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between text-[10px] font-mono text-slate-400 border-t border-cyan-500/20 pt-2">
-                  <span className="truncate pr-2">COMMS: {PORTFOLIO_DATA.profile.email}</span>
-                  <span className="text-cyan-400 shrink-0">VERIFIED // VIT '26</span>
+                {/* Technical Credentials & Discipline Matrix */}
+                <div className="relative z-10 grid grid-cols-2 gap-2 text-[10px] sm:text-[11px] font-mono my-1">
+                  <div className="p-2 rounded-lg bg-slate-950/70 border border-cyan-500/20">
+                    <div className="text-cyan-400 font-bold mb-0.5 text-[9px] sm:text-[10px]">CORE ARCHITECTURE</div>
+                    <div className="text-slate-300 truncate">Software Engineering & SQA</div>
+                  </div>
+                  <div className="p-2 rounded-lg bg-slate-950/70 border border-cyan-500/20">
+                    <div className="text-cyan-400 font-bold mb-0.5 text-[9px] sm:text-[10px]">BROADCAST OPS</div>
+                    <div className="text-slate-300 truncate">RJ SOMU @ 90.8 MHz Console</div>
+                  </div>
+                  <div className="p-2 rounded-lg bg-slate-950/70 border border-cyan-500/20">
+                    <div className="text-cyan-400 font-bold mb-0.5 text-[9px] sm:text-[10px]">ENTERPRISE POS</div>
+                    <div className="text-slate-300 truncate">FastAPI + PostgreSQL + Docker</div>
+                  </div>
+                  <div className="p-2 rounded-lg bg-slate-950/70 border border-cyan-500/20">
+                    <div className="text-cyan-400 font-bold mb-0.5 text-[9px] sm:text-[10px]">AI PIPELINES</div>
+                    <div className="text-slate-300 truncate">Yap-To-Tale Story Engine</div>
+                  </div>
+                </div>
+
+                {/* Card Back Footer */}
+                <div className="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-400 border-t border-cyan-500/20 pt-2">
+                  <div className="flex items-center gap-1.5 truncate pr-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0" />
+                    <span className="truncate">{PORTFOLIO_DATA.profile.email}</span>
+                  </div>
+                  <div className="flex items-center gap-2 shrink-0">
+                    <a
+                      href={PORTFOLIO_DATA.profile.resumeUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="px-2.5 py-1 rounded bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-bold text-[10px] hover:brightness-110 flex items-center gap-1 transition-all"
+                    >
+                      <Download className="w-3 h-3" />
+                      <span>CV</span>
+                    </a>
+                    <span className="text-cyan-400 font-bold hidden xs:inline">VIT '26</span>
+                  </div>
                 </div>
               </div>
             </motion.div>

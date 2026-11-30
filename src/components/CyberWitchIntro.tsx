@@ -1,4 +1,4 @@
-﻿import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Zap, FastForward, ShieldAlert } from 'lucide-react';
 
@@ -193,196 +193,194 @@ export default function CyberWitchIntro({ onComplete }: CyberWitchIntroProps) {
 
           {/* Main Visual Arena: The Cyber Witch & Card */}
           <div className="relative w-full max-w-lg my-auto h-[320px] sm:h-[380px] flex items-center justify-center overflow-hidden">
-            
-            {/* The Stylized Cyber Witch Silhouette â€” swing/pendulum motion */}
-            <motion.div
-              className="relative z-10 flex flex-col items-center origin-top"
-              animate={witchAnimation}
-              transition={witchTransition}
-            >
-              {/* Cyber Witch Vector Art */}
-              <svg
-                width="220"
-                height="260"
-                viewBox="0 0 280 320"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                className="drop-shadow-[0_0_25px_rgba(0,240,255,0.35)] max-w-full"
+            <div className="relative w-full max-w-lg my-auto h-[320px] sm:h-[380px] flex items-center justify-center overflow-visible [perspective:1200px]">
+
+              {/* The Stylized Cyber Witch Silhouette â€” swing/pendulum motion */}
+              <motion.div
+                className="relative z-10 flex flex-col items-center origin-top"
+                animate={witchAnimation}
+                transition={witchTransition}
               >
-                {/* Flowing Cyber Cloak / Cowl */}
-                <path
-                  d="M140 20 L80 90 L60 210 L30 310 L140 290 L250 310 L220 210 L200 90 Z"
-                  fill="#081026"
-                  stroke="#00f0ff"
-                  strokeWidth="1.5"
-                  strokeOpacity="0.4"
-                />
+                {/* Cyber Witch Lokah v2.0 Character Model */}
+                <div className="relative w-[180px] h-[240px] sm:w-[220px] sm:h-[280px]">
+                  {/* Cyan energy aura behind the witch */}
+                  <motion.div
+                    className="absolute inset-0 rounded-full bg-cyan-500/15 blur-2xl scale-110"
+                    animate={{ opacity: [0.3, 0.6, 0.3], scale: [1.05, 1.15, 1.05] }}
+                    transition={{ duration: 2.5, repeat: Infinity, ease: 'easeInOut' }}
+                  />
+                  <img
+                    src="/assets/images/cyber-witch-lokah.jpg"
+                    alt="Cyber Witch Lokah v2.0"
+                    className="relative w-full h-full object-contain drop-shadow-[0_0_30px_rgba(0,240,255,0.4)] z-10"
+                    style={{
+                      maskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
+                      WebkitMaskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
+                    }}
+                  />
+                  {/* Scanline overlay effect */}
+                  <div
+                    className="absolute inset-0 z-20 pointer-events-none opacity-10"
+                    style={{
+                      backgroundImage: 'repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,240,255,0.08) 2px, rgba(0,240,255,0.08) 4px)',
+                    }}
+                  />
+                  {/* Glowing visor shimmer */}
+                  <motion.div
+                    className="absolute top-[28%] left-1/2 -translate-x-1/2 w-16 sm:w-20 h-1 bg-cyan-400 rounded-full z-30 blur-[2px]"
+                    animate={{ opacity: [0.4, 0.9, 0.4], scaleX: [0.9, 1, 0.9] }}
+                    transition={{ duration: 1.5, repeat: Infinity }}
+                    style={{ boxShadow: '0 0 12px #00f0ff, 0 0 24px #00f0ff' }}
+                  />
+                </div>
 
-                {/* Inner Shadows and Geometric Facets */}
-                <path
-                  d="M140 30 L105 100 L95 240 L140 280 L185 240 L175 100 Z"
-                  fill="#050a18"
-                />
+                {/* Model designation tag */}
+                <motion.div
+                  className="mt-1 px-3 py-1 rounded-md bg-cyan-950/60 border border-cyan-500/30 text-[9px] sm:text-[10px] font-mono text-cyan-400 tracking-widest"
+                  animate={{ opacity: [0.5, 1, 0.5] }}
+                  transition={{ duration: 2, repeat: Infinity }}
+                >
+                  LOKAH_MODEL_v2.0
+                </motion.div>
 
-                {/* High-Tech Visor / Eye Slit */}
-                <motion.path
-                  d="M110 95 L170 95"
-                  stroke="#00f0ff"
-                  strokeWidth="4"
-                  strokeLinecap="round"
-                  animate={{ opacity: [0.7, 1, 0.7] }}
-                  transition={{ duration: 1.5, repeat: Infinity }}
-                  className="filter drop-shadow-[0_0_8px_#00f0ff]"
-                />
+                {/* Glowing Aura Beneath Feet */}
+                <div className="w-44 h-8 -mt-2 bg-cyan-500/25 blur-xl rounded-full" />
+              </motion.div>
 
-                {/* Cybernetic Arm holding the card */}
-                <path
-                  d="M175 130 L225 170 L245 150"
-                  stroke="#00f0ff"
-                  strokeWidth="3"
-                  strokeLinecap="round"
-                  strokeDasharray="6 3"
-                />
-
-                {/* Runic Energy Nodes on Arm */}
-                <circle cx="175" cy="130" r="4" fill="#00f0ff" />
-                <circle cx="200" cy="150" r="3" fill="#38bdf8" />
-                <circle cx="225" cy="170" r="4" fill="#00f0ff" />
-
-                {/* Subtle digital crown / antennas */}
-                <path
-                  d="M130 15 L140 5 L150 15"
-                  stroke="#00f0ff"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                />
-              </svg>
-
-              {/* Glowing Aura Beneath Feet */}
-              <div className="w-44 h-6 -mt-3 bg-cyan-500/20 blur-xl rounded-full" />
-            </motion.div>
-
-            {/* The Floating / Thrown Holographic Card */}
-            <motion.div
-              className="absolute z-20 cursor-pointer"
-              initial={{ x: 50, y: -20, rotateZ: 12, scale: 0.85 }}
-              animate={
-                stage === 'throwing'
-                  ? {
+              {/* The Floating / Thrown Holographic Card */}
+              <motion.div
+                className="absolute z-20 cursor-pointer"
+                className="absolute z-20 cursor-pointer outline-none focus:outline-none select-none ring-0 [-webkit-tap-highlight-color:transparent]"
+                initial={{ x: 50, y: -20, rotateZ: 12, scale: 0.85 }}
+                animate={
+                  stage === 'throwing'
+                    ? {
                       scale: [0.85, 1.4, 3.8],
                       rotateX: [0, 45, 120],
                       rotateY: [12, -30, -720],
                       x: [50, 0, 0],
                       y: [-20, 0, 0],
                       opacity: [1, 1, 0.95],
+                      opacity: [1, 1, 0.85, 0],
                     }
-                  : {
+                    : {
                       y: [-25, -15, -25],
                       rotateZ: [10, 16, 10],
                       scale: [0.85, 0.9, 0.85],
                     }
-              }
-              transition={
-                stage === 'throwing'
-                  ? { duration: 0.95, ease: [0.16, 1, 0.3, 1] }
-                  : { duration: 3, repeat: Infinity, ease: 'easeInOut' }
-              }
-              onClick={triggerThrow}
-            >
-              {/* Card Exterior Glow */}
-              <div className="relative w-52 sm:w-64 h-32 sm:h-36 rounded-xl p-3 sm:p-4 bg-gradient-to-br from-cyan-950/80 via-blue-950/90 to-slate-950/90 border-2 border-cyan-400 shadow-[0_0_25px_rgba(0,240,255,0.4)] backdrop-blur-md flex flex-col justify-between overflow-hidden">
-                {/* Holographic light streak */}
-                <motion.div
-                  className="absolute inset-0 bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent skew-x-12"
-                  animate={{ x: ['-100%', '200%'] }}
-                  transition={{ duration: 2.2, repeat: Infinity, ease: 'linear' }}
-                />
-
-                <div className="flex items-center justify-between text-[10px] font-mono text-cyan-300">
-                  <span className="flex items-center gap-1 font-bold">
-                    <Zap className="w-3 h-3 text-cyan-400" />
-                    SOORIYA.CARD
-                  </span>
-                  <span className="px-1.5 py-0.5 bg-cyan-400/20 rounded text-[9px] text-cyan-300">
-                    M.TECH // VIT
-                  </span>
-                </div>
-
-                <div className="my-auto">
-                  <div className="text-xs sm:text-sm font-bold tracking-wider text-white font-mono truncate">
-                    SOORIYA MOORTHY
-                  </div>
-                  <div className="text-[9px] sm:text-[10px] text-cyan-300 font-mono tracking-wide">
-                    SOFTWARE ENGINEER
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-between text-[9px] font-mono text-slate-400 border-t border-cyan-500/30 pt-1">
-                  <span>RJ SOMU @ VIT RADIO</span>
-                  <span className="text-cyan-400 font-bold">FLICK</span>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Lens flare burst when throwing */}
-            {stage === 'throwing' && (
-              <motion.div
-                className="absolute inset-0 flex items-center justify-center pointer-events-none z-30 overflow-hidden"
-                initial={{ opacity: 0, scale: 0.2 }}
-                animate={{ opacity: [0, 1, 0.8], scale: [0.2, 1.5, 2.5] }}
-                transition={{ duration: 0.9 }}
+                }
+                transition={
+                  stage === 'throwing'
+                    ? { duration: 0.95, ease: [0.16, 1, 0.3, 1] }
+                    : { duration: 3, repeat: Infinity, ease: 'easeInOut' }
+                }
+                onClick={triggerThrow}
               >
-                <div className="w-[450px] sm:w-[600px] h-[450px] sm:h-[600px] rounded-full bg-radial from-cyan-400/50 via-blue-600/20 to-transparent blur-2xl" />
+                {/* Card Exterior Glow */}
+                <div className="relative w-52 sm:w-64 h-32 sm:h-36 rounded-xl p-3 sm:p-4 bg-gradient-to-br from-cyan-950/80 via-blue-950/90 to-slate-950/90 border-2 border-cyan-400 shadow-[0_0_25px_rgba(0,240,255,0.4)] backdrop-blur-md flex flex-col justify-between overflow-hidden">
+                  <div className="relative w-52 sm:w-64 h-32 sm:h-36 rounded-xl p-3 sm:p-4 bg-gradient-to-br from-cyan-950/90 via-blue-950/90 to-slate-950/95 border-2 border-cyan-400 shadow-[0_0_25px_rgba(0,240,255,0.4)] backdrop-blur-md flex flex-col justify-between overflow-hidden outline-none ring-0">
+                    {/* Holographic light streak */}
+                    <motion.div
+                      className="absolute inset-0 bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent skew-x-12"
+                      className="absolute inset-0 bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent skew-x-12 pointer-events-none"
+                      animate={{ x: ['-100%', '200%'] }}
+                      transition={{ duration: 2.2, repeat: Infinity, ease: 'linear' }}
+                    />
+
+                    <div className="flex items-center justify-between text-[10px] font-mono text-cyan-300">
+                      <span className="flex items-center gap-1 font-bold">
+                        <Zap className="w-3 h-3 text-cyan-400" />
+                        SOORIYA.CARD
+                      </span>
+                      <span className="px-1.5 py-0.5 bg-cyan-400/20 rounded text-[9px] text-cyan-300">
+                        M.TECH // VIT
+                      </span>
+                    </div>
+
+                    <div className="my-auto">
+                      <div className="text-xs sm:text-sm font-bold tracking-wider text-white font-mono truncate">
+                        SOORIYA MOORTHY
+                      </div>
+                      <div className="text-[9px] sm:text-[10px] text-cyan-300 font-mono tracking-wide">
+                        SOFTWARE ENGINEER
+                      </div>
+                    </div>
+
+                    <div className="flex items-center justify-between text-[9px] font-mono text-slate-400 border-t border-cyan-500/30 pt-1">
+                      <span>RJ SOMU @ VIT RADIO</span>
+                      <span className="text-cyan-400 font-bold">FLICK</span>
+                    </div>
+                  </div>
               </motion.div>
-            )}
-          </div>
 
-          {/* Bottom HUD: Progress & Throw Button */}
-          <div className="relative z-20 w-full max-w-md px-2 sm:px-6 flex flex-col items-center gap-3">
-            <div className="w-full flex items-center justify-between text-[11px] sm:text-xs font-mono text-cyan-400/80">
-              <span className="flex items-center gap-1.5 truncate pr-2">
-                <ShieldAlert className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
-                <span className="truncate">{statusText}</span>
-              </span>
-              <span className="font-bold text-cyan-300 shrink-0">{progress}%</span>
+              {/* Lens flare burst when throwing */}
+              {/* Lens flare burst when throwing - Smooth borderless radial burst */}
+              {stage === 'throwing' && (
+                <motion.div
+                  className="absolute inset-0 flex items-center justify-center pointer-events-none z-30 overflow-hidden"
+                  className="absolute inset-0 flex items-center justify-center pointer-events-none z-30 overflow-visible"
+                  initial={{ opacity: 0, scale: 0.2 }}
+                  animate={{ opacity: [0, 1, 0.8], scale: [0.2, 1.5, 2.5] }}
+                  transition={{ duration: 0.9 }}
+                  animate={{ opacity: [0, 1, 0.7, 0], scale: [0.2, 1.4, 2.6] }}
+                  transition={{ duration: 0.95 }}
+                >
+                  <div className="w-[450px] sm:w-[600px] h-[450px] sm:h-[600px] rounded-full bg-radial from-cyan-400/50 via-blue-600/20 to-transparent blur-2xl" />
+                  <div
+                    className="w-[450px] sm:w-[650px] h-[450px] sm:h-[650px] rounded-full blur-3xl pointer-events-none"
+                    style={{
+                      background: 'radial-gradient(circle, rgba(0, 240, 255, 0.45) 0%, rgba(59, 130, 246, 0.2) 40%, transparent 70%)',
+                    }}
+                  />
+                </motion.div>
+              )}
             </div>
 
-            {/* Progress bar */}
-            <div className="w-full h-1.5 bg-slate-900 border border-cyan-500/30 rounded-full overflow-hidden p-[1px]">
-              <motion.div
-                className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"
-                style={{ width: `${progress}%` }}
-              />
-            </div>
+            {/* Bottom HUD: Progress & Throw Button */}
+            <div className="relative z-20 w-full max-w-md px-2 sm:px-6 flex flex-col items-center gap-3">
+              <div className="w-full flex items-center justify-between text-[11px] sm:text-xs font-mono text-cyan-400/80">
+                <span className="flex items-center gap-1.5 truncate pr-2">
+                  <ShieldAlert className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                  <span className="truncate">{statusText}</span>
+                </span>
+                <span className="font-bold text-cyan-300 shrink-0">{progress}%</span>
+              </div>
 
-            {/* Interactive Throw Trigger Action */}
-            <motion.button
-              type="button"
-              onClick={triggerThrow}
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-              className={`w-full py-3 px-4 rounded-lg font-mono text-xs sm:text-sm tracking-wider font-semibold transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer ${
-                stage === 'ready'
+              {/* Progress bar */}
+              <div className="w-full h-1.5 bg-slate-900 border border-cyan-500/30 rounded-full overflow-hidden p-[1px]">
+                <motion.div
+                  className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"
+                  style={{ width: `${progress}%` }}
+                />
+              </div>
+
+              {/* Interactive Throw Trigger Action */}
+              <motion.button
+                type="button"
+                onClick={triggerThrow}
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+                className={`w-full py-3 px-4 rounded-lg font-mono text-xs sm:text-sm tracking-wider font-semibold transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer ${stage === 'ready'
                   ? 'bg-gradient-to-r from-cyan-500 to-blue-600 text-black shadow-[0_0_25px_rgba(0,240,255,0.6)] hover:brightness-110'
                   : stage === 'throwing'
-                  ? 'bg-cyan-500 text-black shadow-[0_0_40px_rgba(0,240,255,0.9)]'
-                  : 'bg-slate-900/80 text-cyan-400/50 border border-cyan-500/20 cursor-wait'
-              }`}
-            >
-              <Zap className="w-4 h-4 shrink-0" />
-              <span>
-                {stage === 'ready'
-                  ? 'THROW CARD // ENTER HERO CARD'
-                  : stage === 'throwing'
-                  ? 'TRANSITIONING TO HERO...'
-                  : 'SYNTHESIZING PROTOCOL...'}
-              </span>
-            </motion.button>
+                    ? 'bg-cyan-500 text-black shadow-[0_0_40px_rgba(0,240,255,0.9)]'
+                    : 'bg-slate-900/80 text-cyan-400/50 border border-cyan-500/20 cursor-wait'
+                  }`}
+              >
+                <Zap className="w-4 h-4 shrink-0" />
+                <span>
+                  {stage === 'ready'
+                    ? 'THROW CARD // ENTER HERO CARD'
+                    : stage === 'throwing'
+                      ? 'TRANSITIONING TO HERO...'
+                      : 'SYNTHESIZING PROTOCOL...'}
+                </span>
+              </motion.button>
 
-            <p className="text-[10px] text-slate-500 font-mono tracking-widest text-center">
-              PRESS [ESC] TO SKIP TO VISITING CARD
-            </p>
-          </div>
+              <p className="text-[10px] text-slate-500 font-mono tracking-widest text-center">
+                PRESS [ESC] TO SKIP TO VISITING CARD
+              </p>
+            </div>
         </motion.div>
       )}
     </AnimatePresence>

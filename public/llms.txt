@@ -1,0 +1,28 @@
+# Sooriya Moorthy (Sooriya Moorthy R / RJ Somu)
+
+> Official portfolio of Sooriya Moorthy — Integrated M.Tech Software Engineering student at Vellore Institute of Technology (VIT Vellore, 8.27 CGPA), Advisory Member & Former Vice Chairperson at VIT Community Radio 90.8 MHz, Gravitas 2026 Manager, Systems Architect, and creator of Ponnangai POS.
+
+## Identity & Links
+- **Canonical URL**: https://sooriyamoorthy.ponnangai.com/
+- **GitHub**: https://github.com/sooriya-moorthy-0107
+- **LinkedIn**: https://linkedin.com/in/sooriya-moorthy
+- **Resume / CV**: https://sooriyamoorthy.ponnangai.com/assets/Resume.pdf
+- **Enterprise Website**: https://ponnangai.com
+- **Email**: sooriyamoorthy0107@gmail.com
+- **Location**: Vellore / Chennai, Tamil Nadu, India
+
+## Core Engineering Stack
+- **Languages**: Python, Java, TypeScript, JavaScript, C, C++
+- **Backend & Data**: FastAPI, PostgreSQL (ACID transactions, indexing, locking), Docker, REST APIs, WebSockets
+- **Frontend & 3D**: React, Next.js, Tailwind CSS, Three.js, WebGL, Framer Motion
+- **Cloud & Operations**: AWS (EC2, S3, DynamoDB), Git, GitHub Actions (CI/CD), Vercel, Cloudflare, Agile, Jira, Software Quality Assurance (SQA)
+
+## Featured Production Projects
+- [Ponnangai POS & Inventory](https://github.com/sooriya-moorthy-0107/Ponnangai-POS): Production-grade retail Point of Sale & Inventory Management platform built for Ponnangai Enterprises with FastAPI, PostgreSQL, Docker, Python, and Tailwind CSS (<120ms transaction latency, 100% audit accuracy).
+- [Yap-To-Tale AI Story Engine](https://github.com/sooriya-moorthy-0107): Multimodal generative AI audio-narrative pipeline converting unstructured prompts into serialized narrative scripts with TTS voice modulation using Python, LLM APIs, and React.
+- [EffortLeap Analytics](https://github.com/sooriya-moorthy-0107): Predictive Agile effort estimation & metric modeling engine built with Python, Scikit-Learn, FastAPI, and Chart.js (+28% sprint estimation accuracy).
+- [AI Search Simulator & Engine](https://github.com/sooriya-moorthy-0107): Vector retrieval and algorithmic paradigm explorer implementing semantic vector embeddings, RAG concepts, cosine similarity, and BM25 ranking in Python & NumPy.
+
+## Leadership & Campus Media
+- **VIT Community Radio (90.8 MHz)**: Advisory Member & Former Vice Chairperson; Creator & Host (RJ Somu) of *Campus Quiz ! Can U Answer This ?*.
+- **Gravitas Tech Fest (VIT Vellore)**: Volunteer (2024) -> Coordinator (2025) -> Manager (2026).

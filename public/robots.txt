@@ -1,6 +1,43 @@
-User-agent: *
+# robots.txt for Sooriya Moorthy Portfolio
+# Canonical Domain: https://sooriyamoorthy.ponnangai.com
+
+User-agent: Googlebot
 Allow: /
 
-# Sitemap Index
+User-agent: Googlebot-Image
+Allow: /assets/images/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI Search & Answer Engines
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /legacy/
+
 Sitemap: https://sooriyamoorthy.ponnangai.com/sitemap.xml
 Host: https://sooriyamoorthy.ponnangai.com

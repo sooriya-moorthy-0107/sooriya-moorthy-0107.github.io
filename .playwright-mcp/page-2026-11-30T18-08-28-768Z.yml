@@ -1,0 +1,582 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: SYS.INIT // LOKAH_RESONANCE_V2
+      - button "SKIP" [ref=e9] [cursor=pointer]
+    - generic [ref=e14]:
+      - generic [ref=e16]:
+        - img "Cyber Witch Lokah v2.0" [ref=e20]
+        - generic [ref=e26]: LOKAH_MODEL v2.0
+      - generic [ref=e30] [cursor=pointer]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: SOORIYA.CARD
+          - generic [ref=e35]: M.TECH // VIT
+        - generic [ref=e36]:
+          - generic [ref=e37]: SOORIYA MOORTHY
+          - generic [ref=e38]: SOFTWARE ENGINEER
+        - generic [ref=e39]:
+          - generic [ref=e40]: RJ SOMU @ VIT RADIO
+          - generic [ref=e41]: FLICK
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: CALIBRATING NEURAL FREQUENCIES...
+        - generic [ref=e48]: 0%
+      - button "SYNTHESIZING PROTOCOL..." [ref=e50]
+      - paragraph [ref=e54]: PRESS [ESC] TO SKIP TO VISITING CARD
+  - banner [ref=e55]:
+    - generic [ref=e56]:
+      - button "SOORIYA MOORTHY SDE // VIT VELLORE" [ref=e57] [cursor=pointer]:
+        - generic [ref=e61]:
+          - generic [ref=e62]: SOORIYA MOORTHY
+          - generic [ref=e63]: SDE // VIT VELLORE
+      - navigation "Section navigation" [ref=e66]:
+        - link "00 // CARD" [ref=e67] [cursor=pointer]:
+          - /url: "#hero"
+        - link "01 // PROFILE" [ref=e68] [cursor=pointer]:
+          - /url: "#foundation"
+        - link "02 // SKILLS" [ref=e69] [cursor=pointer]:
+          - /url: "#arsenal"
+        - link "03 // CAMPUS" [ref=e70] [cursor=pointer]:
+          - /url: "#personal"
+        - link "04 // CONSOLE" [ref=e71] [cursor=pointer]:
+          - /url: "#terminal"
+        - link "05 // PROJECTS" [ref=e72] [cursor=pointer]:
+          - /url: "#artifacts"
+        - link "06 // CONTACT" [ref=e73] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e74]:
+        - button "Switch to Light Theme" [ref=e75] [cursor=pointer]
+        - button "Replay Cyber Witch Opening" [ref=e82] [cursor=pointer]
+        - link "CV" [ref=e86] [cursor=pointer]:
+          - /url: /assets/Resume.pdf
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]: SYS // INTERACTIVE VISITING CARD
+        - generic [ref=e98]:
+          - button [ref=e99] [cursor=pointer]
+          - generic [ref=e103]: ACTIVE
+      - generic [ref=e104]:
+        - generic [ref=e106]:
+          - img "Cyber Witch Lokah v2.0" [ref=e110]
+          - generic [ref=e116]: LOKAH_MODEL v2.0
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - generic [ref=e124]:
+                - img "Sooriya Moorthy" [ref=e126]
+                - generic [ref=e128]:
+                  - generic [ref=e129]:
+                    - generic [ref=e130]: SYS.ID // SM-0107
+                    - generic [ref=e131]: ONLINE
+                  - generic [ref=e132]: Vellore / Chennai, India
+              - button "SPECS" [ref=e137] [cursor=pointer]
+            - generic [ref=e142]:
+              - heading "SOORIYA MOORTHY" [level=1] [ref=e143]
+              - generic [ref=e145]:
+                - generic [ref=e146]: SOFTWARE ENGINEER
+                - generic [ref=e147]: •
+                - generic [ref=e148]: SYSTEMS ARCHITECT
+              - paragraph [ref=e149]: Building resilient software systems and scalable architectures — with the precision and calm of someone who's gone live on-air in front of thousands.
+            - generic [ref=e150]:
+              - generic [ref=e151]:
+                - generic [ref=e152]: RJ SOMU @ VIT Community Radio
+                - generic [ref=e159]: SDE with 8.27 CGPA @ VIT Vellore
+              - generic [ref=e160]:
+                - link "GitHub Profile" [ref=e161] [cursor=pointer]:
+                  - /url: https://github.com/sooriya-moorthy-0107
+                - link "LinkedIn" [ref=e165] [cursor=pointer]:
+                  - /url: https://linkedin.com/in/sooriya-moorthy
+                - link "CV" [ref=e170] [cursor=pointer]:
+                  - /url: /assets/Resume.pdf
+          - generic:
+            - generic:
+              - generic: DIGITAL DOSSIER // VERIFIED IDENTITIES
+              - button "FRONT"
+            - generic:
+              - generic: DIRECT NETWORK CHANNELS & PROFILES
+              - generic:
+                - link "LinkedIn sooriya-moorthy":
+                  - /url: https://linkedin.com/in/sooriya-moorthy
+                  - generic:
+                    - generic: LinkedIn
+                    - generic: sooriya-moorthy
+                - link "GitHub sooriya-moorthy-0107":
+                  - /url: https://github.com/sooriya-moorthy-0107
+                  - generic:
+                    - generic: GitHub
+                    - generic: sooriya-moorthy-0107
+                - link "Instagram @sooriya_0107":
+                  - /url: https://instagram.com/sooriya_0107
+                  - generic:
+                    - generic: Instagram
+                    - generic: "@sooriya_0107"
+            - generic:
+              - generic:
+                - generic: CORE ARCHITECTURE
+                - generic: Software Engineering & SQA
+              - generic:
+                - generic: BROADCAST OPS
+                - generic: RJ SOMU @ 90.8 MHz Console
+              - generic:
+                - generic: ENTERPRISE POS
+                - generic: FastAPI + PostgreSQL + Docker
+              - generic:
+                - generic: AI PIPELINES
+                - generic: Yap-To-Tale Story Engine
+            - generic:
+              - generic: sooriyamoorthy0107@gmail.com
+              - generic:
+                - link "CV":
+                  - /url: /assets/Resume.pdf
+        - button "CLICK TO FLIP CARD (SPECS / FRONT)" [ref=e175] [cursor=pointer]
+      - button "SCROLL TO COMMENCE NARRATIVE" [ref=e180] [cursor=pointer]
+    - generic [ref=e185]:
+      - generic [ref=e186]:
+        - generic [ref=e187]: CHAPTER 01 // FOUNDATION & ARCHITECTURE
+        - heading "Architectural Rigor × Operational Calm" [level=2] [ref=e190]
+        - paragraph [ref=e191]: A software engineer building resilient, zero-downtime systems — bringing the composure of live operations into distributed software architectures.
+      - generic [ref=e192]:
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - generic [ref=e195]: SOFTWARE ENGINEERING DOSSIER // SOORIYA MOORTHY
+            - generic [ref=e199]:
+              - paragraph [ref=e200]: I am a final-year Integrated M.Tech Software Engineering student at VIT Vellore, building production-grade systems that solve real business problems — from enterprise retail POS platforms to multimodal AI pipelines and predictive analytics engines.
+              - paragraph [ref=e201]: "\"Beyond code, I've operated live broadcast consoles at VIT Community Radio (90.8 MHz), managed high-stakes campus events, and hosted shows reaching thousands of listeners — experiences that forged an uncompromising zero-downtime, high-pressure execution mindset I carry into every software system I build.\""
+              - paragraph [ref=e202]: "I bring that same discipline to software: clean architecture, ACID-compliant databases, automated CI/CD, and systems that hold up when it matters most."
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - heading "Systems Architecture" [level=4] [ref=e210]
+              - paragraph [ref=e211]: Designing backend services and relational databases with strict ACID compliance, automated rollback, and fault-tolerant error handling across production environments.
+            - generic [ref=e212]:
+              - heading "High-Pressure Execution" [level=4] [ref=e216]
+              - paragraph [ref=e217]: Real-time decision making under pressure — honed from managing live radio broadcasts for thousands and leading large-scale campus events as a manager.
+            - generic [ref=e218]:
+              - heading "Product Quality & Strategy" [level=4] [ref=e223]
+              - paragraph [ref=e224]: Specializing in Software Quality Assurance, requirement modeling, agile sprint execution, and bridging business requirements into clean, testable code.
+        - generic [ref=e225]:
+          - generic [ref=e227]:
+            - img "Sooriya Moorthy at his software engineering workstation at VIT Vellore" [ref=e228]
+            - generic [ref=e231]: "ENGINEER: SOORIYA MOORTHY"
+            - generic [ref=e232]:
+              - generic [ref=e233]: VELLORE INST. OF TECHNOLOGY
+              - generic [ref=e234]: "STATUS: ACTIVE SDE"
+          - generic [ref=e235]:
+            - generic [ref=e236]:
+              - generic [ref=e237]: "8.27"
+              - generic [ref=e238]: Academic CGPA
+              - generic [ref=e239]: Integrated M.Tech Software Eng.
+            - generic [ref=e240]:
+              - generic [ref=e241]: 10+
+              - generic [ref=e242]: Tech Stack
+              - generic [ref=e243]: Languages, frameworks & cloud tools
+            - generic [ref=e244]:
+              - generic [ref=e245]: 3+
+              - generic [ref=e246]: Campus Events
+              - generic [ref=e247]: Gravitas leadership — Volunteer → Manager
+            - generic [ref=e248]:
+              - generic [ref=e249]: 100%
+              - generic [ref=e250]: Production Builds
+              - generic [ref=e251]: Zero-loss transactional systems
+          - generic [ref=e257]:
+            - generic [ref=e258]: ACADEMIC ACCREDITATION
+            - generic [ref=e259]: Integrated M.Tech Software Engineering
+            - generic [ref=e260]: Vellore Institute of Technology • 2021 - 2026 • 8.27 CGPA
+    - generic [ref=e261]:
+      - generic [ref=e262]:
+        - generic [ref=e263]: CHAPTER 02 // THE ARSENAL
+        - heading "The Engineering Constellation" [level=2] [ref=e266]
+        - paragraph [ref=e267]: Tools grouped by architecture discipline. Click and hover each node to inspect its production application.
+        - generic [ref=e268]:
+          - button "Core Languages" [ref=e269] [cursor=pointer]
+          - button "Backend & Data" [ref=e275] [cursor=pointer]
+          - button "Cloud & Operations" [ref=e281] [cursor=pointer]
+          - button "Interface & WebGL" [ref=e285] [cursor=pointer]
+      - generic [ref=e289]:
+        - generic [ref=e291]:
+          - generic [ref=e293]:
+            - generic [ref=e294]: "SUB-SYSTEM: CORE LANGUAGES"
+            - paragraph [ref=e295]: Foundational syntaxes for high-performance computing, data logic, and systems.
+          - generic [ref=e299]:
+            - generic [ref=e300] [cursor=pointer]:
+              - generic [ref=e301]: CORE FOCUS
+              - generic [ref=e306]:
+                - generic [ref=e307]: Python
+                - generic [ref=e309]: Expert
+              - paragraph [ref=e310]: FastAPI backends, AI pipelines, algorithmic scripting
+            - generic [ref=e311] [cursor=pointer]:
+              - generic [ref=e312]:
+                - generic [ref=e313]: Java
+                - generic [ref=e314]: Advanced
+              - paragraph [ref=e315]: Object-oriented architectures, enterprise patterns, concurrency
+            - generic [ref=e316] [cursor=pointer]:
+              - generic [ref=e317]:
+                - generic [ref=e318]: TypeScript / JS
+                - generic [ref=e319]: Advanced
+              - paragraph [ref=e320]: Interactive frontend state, WebGL interfaces, modern APIs
+            - generic [ref=e321] [cursor=pointer]:
+              - generic [ref=e322]:
+                - generic [ref=e323]: C / C++
+                - generic [ref=e324]: Proficient
+              - paragraph [ref=e325]: Data structures, memory optimization, low-level algorithms
+        - generic [ref=e326]:
+          - generic [ref=e327]:
+            - generic [ref=e328]: ACTIVE NODE INSPECTION
+            - heading "Python" [level=3] [ref=e333]
+            - generic [ref=e334]:
+              - generic [ref=e335]:
+                - generic [ref=e336]: PRODUCTION IMPLEMENTATION
+                - paragraph [ref=e337]: FastAPI backends, AI pipelines, algorithmic scripting
+              - generic [ref=e338]:
+                - generic [ref=e339]:
+                  - generic [ref=e340]: PROFICIENCY
+                  - text: Expert
+                - generic [ref=e341]:
+                  - generic [ref=e342]: DEPLOYMENT
+                  - text: VERIFIED
+          - generic [ref=e343]:
+            - heading "System Architecture Standard" [level=4] [ref=e344]
+            - paragraph [ref=e348]: "\"No technology is chosen for novelty. Every layer—from FastAPI's async request routing to PostgreSQL transactional locking and Dockerized container isolation—is validated for sub-second response times and zero data leakage.\""
+            - generic [ref=e349]:
+              - generic [ref=e350]: ACID COMPLIANT
+              - generic [ref=e351]: ASYNCHRONOUS I/O
+    - generic [ref=e352]:
+      - generic [ref=e353]:
+        - generic [ref=e354]: CHAPTER 03 // CAMPUS ACHIEVEMENTS & MEDIA
+        - heading "Leadership, Mic & Stage" [level=2] [ref=e357]
+        - paragraph [ref=e358]: Beyond lines of code — where broadcast engineering booths, street mic interviews, and major university leadership shaped my communication and high-pressure execution.
+      - generic [ref=e359]:
+        - generic [ref=e360]: VIT COMMUNITY RADIO // 90.8 MHz
+        - generic [ref=e368]:
+          - generic [ref=e370]:
+            - generic [ref=e371]:
+              - generic [ref=e372]: ADVISORY MEMBER & FORMER VICE CHAIRPERSON
+              - generic [ref=e377]:
+                - paragraph [ref=e378]:
+                  - text: VIT Community Radio
+                  - strong [ref=e379]: 90.8 MHz
+                  - text: is an authorized campus broadcast station broadcasting across Vellore and streaming online to thousands of listeners. Serving as
+                  - strong [ref=e380]: Advisory Member and Former Vice Chairperson
+                  - text: ", I drove broadcast console engineering, studio management, and multi-RJ program coordination."
+                - paragraph [ref=e381]: "Operating live audio consoles demands instant composure: balancing decibel gains, routing inputs seamlessly between callers and live tracks, and troubleshooting on-the-fly with zero dead air. When thousands listen in real-time, there is no rollback button — a discipline that directly elevates how I architect reliable software systems."
+            - generic [ref=e382]:
+              - generic [ref=e383]: OFFICIAL RADIO HANDLES — @vitradio
+              - generic [ref=e388]:
+                - link "@vitradio" [ref=e389] [cursor=pointer]:
+                  - /url: https://www.instagram.com/vitradio
+                - link "YouTube" [ref=e394] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@vitradio
+                - link "Spotify" [ref=e399] [cursor=pointer]:
+                  - /url: https://open.spotify.com/show/vitradio
+          - generic [ref=e406]:
+            - generic [ref=e407]:
+              - generic [ref=e409]:
+                - img "Sooriya Moorthy (RJ Somu) operating broadcast console at VIT Community Radio 90.8 MHz" [ref=e410]
+                - generic [ref=e413]: CONSOLE EDITING
+              - generic [ref=e415]:
+                - img "Sooriya Moorthy managing live studio broadcast operations at VIT Community Radio 90.8 MHz" [ref=e416]
+                - generic [ref=e419]: BROADCAST OPS
+            - generic [ref=e420]:
+              - generic [ref=e421]: "STANDBY // AIRTIME: MON–FRI 9:00 AM – 6:00 PM"
+              - generic [ref=e424]: VIT RADIO
+      - generic [ref=e425]:
+        - generic [ref=e426]: CAMPUS SHOWCASE // CAMPUS QUIZ! CAN U ANSWER THIS?
+        - generic [ref=e431]:
+          - generic [ref=e433]:
+            - img "RJ Somu (Sooriya Moorthy) hosting Campus Quiz Can U Answer This vox pop show at VIT Vellore" [ref=e434]
+            - generic [ref=e436]: VOX POP // STREET MIC
+            - generic [ref=e437]:
+              - generic [ref=e438]: CAMPUS QUIZ ! CAN U ANSWER THIS ?
+              - generic [ref=e439]: "VIT Community Radio 90.8 MHz • Host: RJ SOMU"
+          - generic [ref=e441]:
+            - generic [ref=e442]:
+              - heading "Campus Quiz ! Can U Answer This ?" [level=3] [ref=e443]
+              - generic [ref=e444]: HOSTED BY RJ SOMU // VIT COMMUNITY RADIO 90.8 MHz
+              - generic [ref=e447]:
+                - paragraph [ref=e448]:
+                  - text: As an RJ at VIT Community Radio, I ideated and hosted the campus-wide hit show
+                  - strong [ref=e449]: "\"Campus Quiz ! Can U Answer This ?\""
+                  - text: . Instead of staying confined inside the studio recording booth, we took the radio outside to where the action was.
+                - paragraph [ref=e450]:
+                  - text: The centerpiece of the show was an energetic
+                  - strong [ref=e451]: vox pop format
+                  - text: (voice of the people) — walking up to random students chilling between lectures and firing unexpected trivia, rapid-fire brain teasers, and fun logic puzzles.
+                - paragraph [ref=e452]: The unpredictable reactions, quick-witted banter, and spontaneous competitive rivalries made every episode intensely entertaining, honing my ability to improvise instantly and command an audience under dynamic live conditions.
+            - generic [ref=e453]:
+              - generic [ref=e454]:
+                - generic [ref=e455]: VOX POP
+                - generic [ref=e456]: SHOW FORMAT
+              - generic [ref=e457]:
+                - generic [ref=e458]: RJ SOMU
+                - generic [ref=e459]: HOST IDENTITY
+              - generic [ref=e460]:
+                - generic [ref=e461]: 90.8 MHz
+                - generic [ref=e462]: CAMPUS REACH
+      - generic [ref=e463]:
+        - generic [ref=e464]: GRAVITAS TECH FEST // 3-YEAR LEADERSHIP TRAJECTORY
+        - generic [ref=e472]:
+          - generic [ref=e473]:
+            - generic [ref=e475]:
+              - generic [ref=e476]:
+                - generic [ref=e478]:
+                  - generic [ref=e479]: "2024"
+                  - generic [ref=e482]: •
+                  - generic [ref=e483]: GRAVITAS '24
+                  - generic [ref=e484]: VOLUNTEER
+                - paragraph [ref=e485]: Stepped onto the ground of Gravitas — VIT's flagship international techno-management carnival — as a volunteer. Managed venue coordination, high-volume student crowds, and logistics across multi-track technical workshops and hackathons.
+              - generic [ref=e486]:
+                - generic [ref=e488]:
+                  - generic [ref=e489]: "2025"
+                  - generic [ref=e492]: •
+                  - generic [ref=e493]: GRAVITAS '25
+                  - generic [ref=e494]: COORDINATOR
+                - paragraph [ref=e495]: Promoted to Coordinator, taking end-to-end ownership of scheduling, external speaker logistics, stage synchronization, and contingency operations for premier technical competitions with hundreds of participants.
+              - generic [ref=e496]:
+                - generic [ref=e498]:
+                  - generic [ref=e499]: "2026"
+                  - generic [ref=e502]: •
+                  - generic [ref=e503]: GRAVITAS '26
+                  - generic [ref=e504]: MANAGER
+                - paragraph [ref=e505]: Elevated to Manager — directing core verticals of Gravitas 2026. Leading teams of coordinators and volunteers, orchestrating cross-functional workflows, budgeting, and delivering India's premier tech fest with zero-failure execution.
+            - generic [ref=e514]:
+              - generic [ref=e515]: LEADERSHIP ASCENT // GRAVITAS TECH FEST
+              - generic [ref=e516]: "Ascending from Ground-Zero Logistics to Executive Command: A 3-year leadership trajectory steering Gravitas — India's premier university techno-management carnival (Volunteer '24 → Coordinator '25 → Executive Manager '26)."
+          - generic [ref=e518]:
+            - img "Sooriya Moorthy serving as Manager at Gravitas 2026 VIT Vellore Tech Fest" [ref=e519]
+            - generic [ref=e522]: GRAVITAS '26 — EXECUTIVE MANAGER
+            - generic [ref=e523]:
+              - generic [ref=e524]: VIT VELLORE // TECH FEST
+              - generic [ref=e525]: APEX EXECUTIVE ROLE
+    - generic [ref=e526]:
+      - generic [ref=e527]:
+        - generic [ref=e528]: CHAPTER 04 // THE COMMAND DECK
+        - heading "Interactive Architecture Terminal" [level=2] [ref=e531]
+        - paragraph [ref=e532]:
+          - text: Execute system queries below to explore production metrics, software blueprints, or engage the
+          - strong [ref=e533]: lokah
+          - text: overdrive sequence.
+      - generic [ref=e534]:
+        - generic [ref=e535]:
+          - generic [ref=e536]: sooriya@mainframe:~$
+          - generic [ref=e543]: TTY-1 // UTF-8 // SDE
+        - generic [ref=e547]:
+          - generic [ref=e548]:
+            - generic [ref=e549]: guest@sooriya:~$
+            - generic [ref=e550]: sys.status
+          - generic [ref=e551]: SOORIYA MOORTHY SYSTEM CONSOLE v2.6.0 [ONLINE] Type "help" or click any routine below to auto-execute queries in real time.
+        - generic [ref=e552]:
+          - textbox "type 'help', 'projects', 'campus', or 'lokah'..." [ref=e553]
+          - button "EXEC" [ref=e554] [cursor=pointer]
+      - generic [ref=e559]:
+        - generic [ref=e560]:
+          - generic [ref=e561]: "CLICK ROUTINE TO RUN:"
+          - button "help" [ref=e564] [cursor=pointer]
+          - button "projects" [ref=e569] [cursor=pointer]
+          - button "skills" [ref=e576] [cursor=pointer]
+          - button "campus" [ref=e581] [cursor=pointer]
+          - button "resume" [ref=e589] [cursor=pointer]
+          - button "lokah" [ref=e594] [cursor=pointer]
+          - button "clear" [ref=e598] [cursor=pointer]
+        - paragraph [ref=e603]: One-click interactive execution • Simulated typewriter stream with audio telemetry
+    - generic [ref=e604]:
+      - generic [ref=e605]:
+        - generic [ref=e606]: CHAPTER 03 // THE ARTIFACTS
+        - heading "Architectural Monoliths" [level=2] [ref=e609]
+        - paragraph [ref=e610]: Production software and AI pipelines built to withstand real-world operational friction.
+        - generic [ref=e611]:
+          - button "All" [ref=e612] [cursor=pointer]
+          - button "Enterprise" [ref=e613] [cursor=pointer]
+          - button "AI & ML" [ref=e614] [cursor=pointer]
+          - button "Algorithms" [ref=e615] [cursor=pointer]
+      - generic [ref=e616]:
+        - generic [ref=e617]:
+          - generic [ref=e618]:
+            - img "Ponnangai POS & Inventory — Custom Point of Sale & Inventory Management Platform (FastAPI, PostgreSQL, Docker, Python, Tailwind CSS)" [ref=e619]
+            - generic [ref=e621]: Enterprise
+            - button "View Blueprint Specs" [ref=e622] [cursor=pointer]
+          - generic [ref=e628]:
+            - generic [ref=e629]:
+              - generic [ref=e630]: Custom Point of Sale & Inventory Management Platform
+              - heading "Ponnangai POS & Inventory" [level=3] [ref=e631]
+              - paragraph [ref=e632]: A production-grade retail point-of-sale software engineered from scratch for Ponnangai Enterprises. Solves daily inventory shrinkage, high-volume checkout speeds, and transactional auditing with zero failure tolerance.
+            - generic [ref=e633]:
+              - generic [ref=e634]: < 120ms transaction latency
+              - generic [ref=e639]: 100% audit accuracy across transactions
+              - generic [ref=e644]: Automated thermal receipt & invoice generation
+            - generic [ref=e649]:
+              - generic [ref=e650]:
+                - generic [ref=e651]: FastAPI
+                - generic [ref=e652]: PostgreSQL
+                - generic [ref=e653]: Docker
+                - generic [ref=e654]: Python
+                - generic [ref=e655]: Tailwind CSS
+              - generic [ref=e656]:
+                - link "Code" [ref=e657] [cursor=pointer]:
+                  - /url: https://github.com/sooriya-moorthy-0107/Ponnangai-POS
+                - button "Blueprint" [ref=e662] [cursor=pointer]
+        - generic [ref=e667]:
+          - generic [ref=e668]:
+            - img "Yap-To-Tale AI Story Engine — Multimodal Generative Audio-Narrative Pipeline (Python, LLM APIs, TTS Voice Pipelines, React, Cloud Storage)" [ref=e669]
+            - generic [ref=e671]: AI & ML
+            - button "View Blueprint Specs" [ref=e672] [cursor=pointer]
+          - generic [ref=e678]:
+            - generic [ref=e679]:
+              - generic [ref=e680]: Multimodal Generative Audio-Narrative Pipeline
+              - heading "Yap-To-Tale AI Story Engine" [level=3] [ref=e681]
+              - paragraph [ref=e682]: An AI-powered multimodal platform that converts user stream-of-consciousness prompts ('yapping') into structured, serialized narrative scripts with dynamic audio narration and synchronized tone transitions.
+            - generic [ref=e683]:
+              - generic [ref=e684]: Dynamic character voice modulation
+              - generic [ref=e689]: Multi-stage prompt chaining pipeline
+              - generic [ref=e694]: Zero-buffer streaming audio generation
+            - generic [ref=e699]:
+              - generic [ref=e700]:
+                - generic [ref=e701]: Python
+                - generic [ref=e702]: LLM APIs
+                - generic [ref=e703]: TTS Voice Pipelines
+                - generic [ref=e704]: React
+                - generic [ref=e705]: Cloud Storage
+              - generic [ref=e706]:
+                - link "Code" [ref=e707] [cursor=pointer]:
+                  - /url: https://github.com/sooriya-moorthy-0107
+                - button "Blueprint" [ref=e712] [cursor=pointer]
+        - generic [ref=e717]:
+          - generic [ref=e718]:
+            - img "EffortLeap Analytics — Predictive Agile Effort Estimation & Metric Modeling (Python, Data Science, Scikit-Learn, FastAPI, Chart.js)" [ref=e719]
+            - generic [ref=e721]: Algorithms
+            - button "View Blueprint Specs" [ref=e722] [cursor=pointer]
+          - generic [ref=e728]:
+            - generic [ref=e729]:
+              - generic [ref=e730]: Predictive Agile Effort Estimation & Metric Modeling
+              - heading "EffortLeap Analytics" [level=3] [ref=e731]
+              - paragraph [ref=e732]: An analytical platform designed to eliminate cognitive bias in software project estimation by analyzing historical commit velocities, story point drift, and developer throughput metrics.
+            - generic [ref=e733]:
+              - generic [ref=e734]: 28% improvement in sprint estimation accuracy
+              - generic [ref=e739]: Algorithmic historical drift detection
+              - generic [ref=e744]: Automated risk scoring for sprint deliverables
+            - generic [ref=e749]:
+              - generic [ref=e750]:
+                - generic [ref=e751]: Python
+                - generic [ref=e752]: Data Science
+                - generic [ref=e753]: Scikit-Learn
+                - generic [ref=e754]: FastAPI
+                - generic [ref=e755]: Chart.js
+              - generic [ref=e756]:
+                - link "Code" [ref=e757] [cursor=pointer]:
+                  - /url: https://github.com/sooriya-moorthy-0107
+                - button "Blueprint" [ref=e762] [cursor=pointer]
+        - generic [ref=e767]:
+          - generic [ref=e768]:
+            - img "AI Search Simulator & Engine — Vector Retrieval & Algorithmic Paradigm Explorer (Python, Vector Embeddings, CLI / Terminal UI, NumPy)" [ref=e769]
+            - generic [ref=e771]: Algorithms
+            - button "View Blueprint Specs" [ref=e772] [cursor=pointer]
+          - generic [ref=e778]:
+            - generic [ref=e779]:
+              - generic [ref=e780]: Vector Retrieval & Algorithmic Paradigm Explorer
+              - heading "AI Search Simulator & Engine" [level=3] [ref=e781]
+              - paragraph [ref=e782]: A terminal and CLI-based search engine simulator implementing semantic vector embeddings, inverted indices, and ranking heuristics to demonstrate modern AI information retrieval.
+            - generic [ref=e783]:
+              - generic [ref=e784]: Sub-millisecond similarity scoring
+              - generic [ref=e789]: Interactive ASCII search telemetry
+              - generic [ref=e794]: Configurable cosine & BM25 ranking modes
+            - generic [ref=e799]:
+              - generic [ref=e800]:
+                - generic [ref=e801]: Python
+                - generic [ref=e802]: Vector Embeddings
+                - generic [ref=e803]: CLI / Terminal UI
+                - generic [ref=e804]: NumPy
+              - generic [ref=e805]:
+                - link "Code" [ref=e806] [cursor=pointer]:
+                  - /url: https://github.com/sooriya-moorthy-0107
+                - button "Blueprint" [ref=e811] [cursor=pointer]
+      - generic [ref=e817]:
+        - generic [ref=e818]:
+          - generic [ref=e819]: OPEN SOURCE & REPOSITORY INDEX
+          - heading "Looking for more architectures?" [level=4] [ref=e820]
+          - paragraph [ref=e821]: Explore additional software repositories, CLI utilities, and algorithmic experiments on GitHub.
+        - link "Visit More on GitHub" [ref=e822] [cursor=pointer]:
+          - /url: https://github.com/sooriya-moorthy-0107
+    - generic [ref=e830]:
+      - generic [ref=e831]: WORDS THAT DRIVE THE BUILD
+      - generic [ref=e839]:
+        - generic [ref=e841]:
+          - generic:
+            - img "Sooriya Moorthy — Software Engineer and RJ Somu at VIT Vellore"
+            - generic [ref=e843]:
+              - generic [ref=e844]: SOORIYA MOORTHY
+              - generic [ref=e845]: SOFTWARE ENGINEER · RJ SOMU
+              - generic [ref=e846]: VIT Vellore · M.Tech Software Engineering
+        - generic [ref=e847]:
+          - generic [ref=e848]:
+            - generic [ref=e849]: "\""
+            - paragraph [ref=e850]: The best way to predict the future is to invent it.
+            - generic [ref=e851]:
+              - generic [ref=e852]: Alan Kay
+              - generic [ref=e853]: Computer Scientist, Inventor of OOP
+          - generic [ref=e854]:
+            - generic [ref=e855]: "\""
+            - paragraph [ref=e856]: Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
+            - generic [ref=e857]:
+              - generic [ref=e858]: Martin Fowler
+              - generic [ref=e859]: Chief Scientist, ThoughtWorks
+          - generic [ref=e860]:
+            - generic [ref=e861]: "\""
+            - paragraph [ref=e862]: Innovation distinguishes between a leader and a follower.
+            - generic [ref=e863]:
+              - generic [ref=e864]: Steve Jobs
+              - generic [ref=e865]: Co-founder, Apple Inc.
+          - generic [ref=e866]:
+            - generic [ref=e867]: "\""
+            - paragraph [ref=e868]: Move fast and ship things that matter — but never ship something you wouldn't stake your reputation on.
+            - generic [ref=e869]:
+              - generic [ref=e870]: Engineering Maxim
+              - generic [ref=e871]: Silicon Valley Principle
+    - generic [ref=e872]:
+      - generic [ref=e873]:
+        - generic [ref=e874]: CHAPTER 04 // TRANSMISSION UPLINK
+        - heading "Establish Direct Comms" [level=2] [ref=e877]
+        - paragraph [ref=e878]: Reach out for software engineering roles, distributed architecture consultation, or product collaborations.
+      - generic [ref=e879]:
+        - generic [ref=e881]:
+          - generic [ref=e882]: DIRECT TRANSMISSION DISPATCH
+          - heading "Send Priority Dispatch" [level=3] [ref=e887]
+          - generic [ref=e888]:
+            - generic [ref=e889]:
+              - generic [ref=e890]: IDENTITY / NAME
+              - textbox "e.g. Recruiters / Engineering Leads" [ref=e891]
+            - generic [ref=e892]:
+              - generic [ref=e893]: RETURN FREQUENCY (EMAIL)
+              - textbox "name@company.com" [ref=e894]
+            - generic [ref=e895]:
+              - generic [ref=e896]: MESSAGE PAYLOAD
+              - textbox "Discuss project requirements, hiring opportunities, or systems architecture..." [ref=e897]
+            - button "TRANSMIT DISPATCH" [ref=e898] [cursor=pointer]
+        - generic [ref=e903]:
+          - generic [ref=e904]:
+            - heading "Direct Comms Coordinates" [level=4] [ref=e905]
+            - generic [ref=e912]:
+              - generic [ref=e913]:
+                - generic [ref=e914]: DIRECT EMAIL
+                - link "sooriyamoorthy0107@gmail.com" [ref=e915] [cursor=pointer]:
+                  - /url: mailto:sooriyamoorthy0107@gmail.com
+              - generic [ref=e920]:
+                - generic [ref=e921]: BASE LOCATION
+                - text: Vellore / Chennai, India
+              - generic [ref=e922]:
+                - generic [ref=e923]: WEBSITE
+                - link "ponnangai.com" [ref=e924] [cursor=pointer]:
+                  - /url: https://ponnangai.com
+          - generic [ref=e925]:
+            - link "GitHub" [ref=e926] [cursor=pointer]:
+              - /url: https://github.com/sooriya-moorthy-0107
+            - link "LinkedIn" [ref=e931] [cursor=pointer]:
+              - /url: https://linkedin.com/in/sooriya-moorthy
+            - link "Resume" [ref=e937] [cursor=pointer]:
+              - /url: /assets/Resume.pdf
+      - generic [ref=e942]:
+        - generic [ref=e943]: SOORIYA MOORTHY // 2026
+        - generic [ref=e944]:
+          - button "REPLAY INTRO" [ref=e945] [cursor=pointer]
+          - button "TOP OF SAGA" [ref=e950] [cursor=pointer]
+  - generic [ref=e954]:
+    - button "Privacy & Cookie Settings" [ref=e955] [cursor=pointer]
+    - button "TRANSMIT COMMS" [ref=e958] [cursor=pointer]

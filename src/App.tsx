@@ -16,7 +16,12 @@ import CookieBanner from './components/CookieBanner';
 import FloatingControls from './components/FloatingControls';
 
 export default function App() {
-  const [showIntro, setShowIntro] = useState(true);
+  const [showIntro, setShowIntro] = useState(() => {
+    if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      return false;
+    }
+    return true;
+  });
   const [forceCookieBanner, setForceCookieBanner] = useState(false);
 
   const handleScrollToChapters = () => {
@@ -44,7 +49,7 @@ export default function App() {
   return (
     <ThemeProvider>
       <div className="relative min-h-screen w-full max-w-full overflow-x-hidden bg-[#050811] dark:bg-[#050811] text-slate-100 dark:text-slate-100 selection:bg-cyan-400 selection:text-black transition-colors duration-300">
-        
+
         {/* Scroll Progress Bar at very top */}
         <ScrollProgressBar />
 
@@ -62,7 +67,7 @@ export default function App() {
         {/* Main Experience Flow */}
         <main className="relative z-10 w-full max-w-full overflow-x-hidden">
           {/* Chapter 0: The 3D Interactive Visiting Card */}
-          <div id="hero">
+          <div>
             <VisitingCardHero
               onScrollToChapters={handleScrollToChapters}
               onReplayIntro={handleReplayIntro}

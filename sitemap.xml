@@ -1,12 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://sooriyamoorthy.ponnangai.com/</loc>
-    <lastmod>2026-10-25</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/my_photo.png</image:loc>
+      <image:title>Sooriya Moorthy — Software Engineer &amp; Systems Architect</image:title>
+      <image:caption>Portrait of Sooriya Moorthy (Sooriya Moorthy R / RJ Somu), Integrated M.Tech Software Engineering at VIT Vellore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/workstation_candid_1776528868544.png</image:loc>
+      <image:title>Sooriya Moorthy at Software Engineering Workstation</image:title>
+      <image:caption>Sooriya Moorthy working on distributed systems and backend architecture at VIT Vellore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/billing_system_ui_1776528904275.png</image:loc>
+      <image:title>Ponnangai POS &amp; Inventory Management System</image:title>
+      <image:caption>Enterprise Point of Sale software built with FastAPI, PostgreSQL, Docker, Python, and Tailwind CSS.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/python_ai.png</image:loc>
+      <image:title>Yap-To-Tale AI Story Engine</image:title>
+      <image:caption>Multimodal generative AI audio-narrative pipeline built with Python, LLMs, TTS, and React.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/effortleap_ui_1776528887944.png</image:loc>
+      <image:title>EffortLeap Analytics — Predictive Agile Effort Estimation</image:title>
+      <image:caption>Agile effort estimation and software metric modeling dashboard powered by Python, Scikit-Learn, and FastAPI.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/ai_simulator_cli_1776528925052.png</image:loc>
+      <image:title>AI Search Simulator &amp; Vector Retrieval Engine</image:title>
+      <image:caption>Terminal and CLI-based semantic vector search and BM25 ranking simulator built with Python and NumPy.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/personal/radio-editing-1.jpg</image:loc>
+      <image:title>VIT Community Radio 90.8 MHz — Broadcast Console Editing</image:title>
+      <image:caption>Sooriya Moorthy (RJ Somu) operating the broadcast console at VIT Community Radio 90.8 MHz.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/personal/radio-editing-2.jpg</image:loc>
+      <image:title>VIT Community Radio 90.8 MHz — Studio Broadcast Operations</image:title>
+      <image:caption>Sooriya Moorthy managing live studio operations at VIT Community Radio 90.8 MHz.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/personal/campus-quiz.jpg</image:loc>
+      <image:title>Campus Quiz ! Can U Answer This ? — Hosted by RJ Somu</image:title>
+      <image:caption>Street-mic vox pop quiz show hosted by RJ Somu (Sooriya Moorthy) for VIT Community Radio 90.8 MHz.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/personal/gravitas-26.jpg</image:loc>
+      <image:title>Gravitas 2026 Manager — VIT Vellore</image:title>
+      <image:caption>Sooriya Moorthy serving as Manager for Gravitas 2026 international tech fest at VIT Vellore.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sooriyamoorthy.ponnangai.com/assets/images/personal/quote-photo.jpg</image:loc>
+      <image:title>Sooriya Moorthy — Software Engineer &amp; RJ Somu</image:title>
+      <image:caption>Sooriya Moorthy, Integrated M.Tech Software Engineering student at VIT Vellore.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sooriyamoorthy.ponnangai.com/assets/Resume.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

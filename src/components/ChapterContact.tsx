@@ -44,7 +44,7 @@ export default function ChapterContact({ onReplayIntro, onScrollToTop }: Chapter
       <div className="flex flex-col items-center text-center mb-12 sm:mb-16">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-400 text-xs font-mono tracking-widest mb-3">
           <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping" />
-          <span>CHAPTER 04 // TRANSMISSION UPLINK</span>
+          <span>CHAPTER 06 // TRANSMISSION UPLINK</span>
         </div>
         <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight font-mono">
           Establish Direct Comms
@@ -221,10 +221,9 @@ export default function ChapterContact({ onReplayIntro, onScrollToTop }: Chapter
       </div>
 
       {/* Footer Navigation Bar */}
-      <div className="mt-16 sm:mt-24 pt-6 sm:pt-8 border-t border-cyan-500/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500 text-center sm:text-left">
+      <footer className="mt-16 sm:mt-24 pt-6 sm:pt-8 border-t border-cyan-500/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500 text-center sm:text-left">
         <div>
           <span>SOORIYA MOORTHY PONNANGAI // 2026</span>
-
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
@@ -250,7 +249,7 @@ export default function ChapterContact({ onReplayIntro, onScrollToTop }: Chapter
             </button>
           )}
         </div>
-      </div>
+      </footer>
 
     </section>
   );

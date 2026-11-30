@@ -13,7 +13,7 @@ import { PORTFOLIO_DATA } from '../data/portfolioData';
 
 export default function ChapterArsenal() {
   const [selectedCategory, setSelectedCategory] = useState<number>(0);
-  const [activeSkill, setActiveSkill] = useState<string | null>('FastAPI');
+  const [activeSkill, setActiveSkill] = useState<string | null>('Python');
 
   const categories = PORTFOLIO_DATA.arsenal;
 
@@ -41,17 +41,21 @@ export default function ChapterArsenal() {
               <button
                 key={idx}
                 type="button"
-                onClick={() => setSelectedCategory(idx)}
+                onClick={() => {
+                  setSelectedCategory(idx);
+                  const feat = cat.skills.find((s) => s.featured);
+                  if (feat) setActiveSkill(feat.name);
+                }}
                 className={`flex items-center gap-1.5 px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg text-xs font-mono transition-all duration-200 cursor-pointer ${
                   isSelected
                     ? 'bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-bold shadow-[0_0_15px_rgba(0,240,255,0.4)]'
                     : 'text-slate-400 hover:text-cyan-300 hover:bg-slate-900'
                 }`}
               >
-                {idx === 0 && <Code2 className="w-3.5 h-3.5" />}
-                {idx === 1 && <Layout className="w-3.5 h-3.5" />}
-                {idx === 2 && <Database className="w-3.5 h-3.5" />}
-                {idx === 3 && <Cloud className="w-3.5 h-3.5" />}
+                {cat.icon === 'Code2' && <Code2 className="w-3.5 h-3.5" />}
+                {cat.icon === 'Database' && <Database className="w-3.5 h-3.5" />}
+                {cat.icon === 'Cloud' && <Cloud className="w-3.5 h-3.5" />}
+                {cat.icon === 'Layout' && <Layout className="w-3.5 h-3.5" />}
                 <span className="truncate">{cat.title}</span>
               </button>
             );
@@ -83,27 +87,41 @@ export default function ChapterArsenal() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
               {categories[selectedCategory].skills.map((skill, sIdx) => {
                 const isActive = activeSkill === skill.name;
+                const isFeatured = skill.featured;
                 return (
                   <motion.div
                     key={sIdx}
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                     onClick={() => setActiveSkill(skill.name)}
-                    className={`cursor-pointer p-3.5 sm:p-4 rounded-xl border transition-all duration-300 ${
+                    className={`relative cursor-pointer p-3.5 sm:p-4 rounded-xl border transition-all duration-300 overflow-hidden ${
                       isActive
-                        ? 'bg-cyan-950/60 border-cyan-400 shadow-[0_0_20px_rgba(0,240,255,0.25)]'
+                        ? 'bg-cyan-950/70 border-cyan-400 shadow-[0_0_25px_rgba(0,240,255,0.3)] ring-1 ring-cyan-400/50'
+                        : isFeatured
+                        ? 'bg-gradient-to-br from-blue-950/60 via-slate-900/70 to-cyan-950/50 border-cyan-400/60 shadow-[0_0_15px_rgba(0,240,255,0.2)] hover:border-cyan-300'
                         : 'bg-slate-900/50 border-cyan-500/20 hover:border-cyan-500/40 hover:bg-slate-900/80'
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono font-bold text-white text-xs sm:text-sm truncate">
+                    {isFeatured && (
+                      <div className="absolute top-0 right-0 px-2 py-0.5 bg-gradient-to-l from-cyan-400 to-blue-500 text-black text-[9px] font-mono font-extrabold tracking-wider rounded-bl-md shadow-sm flex items-center gap-1">
+                        <Sparkles className="w-2.5 h-2.5 fill-black" />
+                        <span>CORE FOCUS</span>
+                      </div>
+                    )}
+                    <div className="flex items-center justify-between gap-2 pr-16 sm:pr-0">
+                      <span className="font-mono font-bold text-white text-xs sm:text-sm truncate flex items-center gap-1.5">
                         {skill.name}
+                        {isFeatured && <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />}
                       </span>
-                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-950/80 border border-blue-500/30 text-cyan-300 shrink-0">
+                      <span className={`text-[10px] font-mono px-2 py-0.5 rounded shrink-0 ${
+                        isFeatured
+                          ? 'bg-cyan-400/20 border border-cyan-400/40 text-cyan-300 font-semibold'
+                          : 'bg-blue-950/80 border border-blue-500/30 text-slate-300'
+                      }`}>
                         {skill.level}
                       </span>
                     </div>
-                    <p className="text-xs text-slate-400 mt-2 leading-relaxed">
+                    <p className="text-xs text-slate-300 mt-2 leading-relaxed">
                       {skill.usage}
                     </p>
                   </motion.div>

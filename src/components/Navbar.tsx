@@ -62,14 +62,13 @@ export default function Navbar({ onReplayIntro }: NavbarProps) {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 w-full overflow-hidden ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 w-full overflow-hidden ${isScrolled
           ? 'bg-[#040713]/85 dark:bg-[#040713]/85 bg-slate-900/85 backdrop-blur-md border-b border-cyan-500/20 py-2.5 sm:py-3 shadow-[0_4px_30px_rgba(0,0,0,0.5)]'
           : 'bg-transparent py-3 sm:py-4'
-      }`}
+        }`}
     >
       <div className="max-w-6xl mx-auto px-3 sm:px-4 flex items-center justify-between">
-        
+
         {/* Brand / Call Sign */}
         <button
           type="button"
@@ -91,22 +90,24 @@ export default function Navbar({ onReplayIntro }: NavbarProps) {
         </button>
 
         {/* Desktop Chapter Navigation with Active Highlighting */}
-        <nav className="hidden lg:flex items-center gap-1 p-1 bg-slate-950/70 border border-cyan-500/20 rounded-full backdrop-blur-md shadow-inner">
+        <nav aria-label="Section navigation" className="hidden lg:flex items-center gap-1 p-1 bg-slate-950/70 border border-cyan-500/20 rounded-full backdrop-blur-md shadow-inner">
           {navLinks.map((link) => {
             const isActive = activeSection === link.id;
             return (
-              <button
+              <a
                 key={link.id}
-                type="button"
-                onClick={() => scrollTo(link.href)}
-                className={`px-3 py-1.5 rounded-full text-xs font-mono transition-all duration-200 cursor-pointer ${
-                  isActive
+                href={link.href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollTo(link.href);
+                }}
+                className={`px-3 py-1.5 rounded-full text-xs font-mono transition-all duration-200 cursor-pointer ${isActive
                     ? 'bg-cyan-500 text-black font-bold shadow-[0_0_15px_rgba(0,240,255,0.4)]'
                     : 'text-slate-300 hover:text-cyan-300 hover:bg-cyan-950/40'
-                }`}
+                  }`}
               >
                 {link.label}
-              </button>
+              </a>
             );
           })}
         </nav>
@@ -175,18 +176,20 @@ export default function Navbar({ onReplayIntro }: NavbarProps) {
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               return (
-                <button
+                <a
                   key={link.id}
-                  type="button"
-                  onClick={() => scrollTo(link.href)}
-                  className={`text-left px-3.5 py-2 rounded-lg font-mono text-xs transition-colors cursor-pointer ${
-                    isActive
+                  href={link.href}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    scrollTo(link.href);
+                  }}
+                  className={`text-left px-3.5 py-2 rounded-lg font-mono text-xs transition-colors cursor-pointer ${isActive
                       ? 'bg-cyan-500 text-black font-bold'
                       : 'text-slate-300 hover:text-cyan-300 hover:bg-cyan-950/40'
-                  }`}
+                    }`}
                 >
                   {link.label}
-                </button>
+                </a>
               );
             })}
           </div>

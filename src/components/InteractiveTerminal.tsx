@@ -1,18 +1,54 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Terminal, CornerDownLeft, Sparkles, X, Zap } from 'lucide-react';
+import { 
+  Terminal, 
+  CornerDownLeft, 
+  X, 
+  Zap,
+  HelpCircle,
+  FolderGit2,
+  Cpu,
+  Radio,
+  FileText,
+  Trash2,
+  Play
+} from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
+
+// Subtle Web Audio synthesizer for tactile terminal typing feedback
+const playTerminalSound = () => {
+  try {
+    const AudioContextClass = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+    if (!AudioContextClass) return;
+    const ctx = new AudioContextClass();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(900, ctx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(1500, ctx.currentTime + 0.04);
+    gain.gain.setValueAtTime(0.03, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.04);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime + 0.04);
+  } catch {
+    // Audio autoplay restrictions or headless env, safely ignore
+  }
+};
 
 export default function InteractiveTerminal() {
   const [terminalHistory, setTerminalHistory] = useState<Array<{ cmd: string; output: string }>>([
     {
       cmd: 'sys.status',
-      output: 'SOORIYA MOORTHY SYSTEM CONSOLE v2.6.0 [ONLINE]\nType "help" or select a quick routine below to query system metrics.'
+      output: 'SOORIYA MOORTHY SYSTEM CONSOLE v2.6.0 [ONLINE]\nType "help" or click any routine below to auto-execute queries in real time.'
     }
   ]);
   const [cliInput, setCliInput] = useState('');
   const [isLokahActive, setIsLokahActive] = useState(false);
+  const [isTyping, setIsTyping] = useState(false);
+  const [executingCmd, setExecutingCmd] = useState<string | null>(null);
   const terminalBoxRef = useRef<HTMLDivElement | null>(null);
   const matrixCanvasRef = useRef<HTMLCanvasElement | null>(null);
 
@@ -93,13 +129,20 @@ export default function InteractiveTerminal() {
     }, 50);
   };
 
-  const handleCommand = (e: React.FormEvent) => {
-    e.preventDefault();
-    const trimmed = cliInput.trim().toLowerCase();
+  const executeCommand = (cmdText: string) => {
+    const trimmed = cmdText.trim().toLowerCase();
     if (!trimmed) return;
+
+    playTerminalSound();
 
     if (trimmed === 'lokah') {
       triggerLokah();
+      setCliInput('');
+      return;
+    }
+
+    if (trimmed === 'clear') {
+      setTerminalHistory([]);
       setCliInput('');
       return;
     }
@@ -110,50 +153,81 @@ export default function InteractiveTerminal() {
         reply = 'Available routines:\n• about    : Engineering profile & VIT credentials\n• projects : Deployed software systems & architectures\n• skills   : Core technology constellation\n• campus   : Campus leadership, Gravitas timeline & radio ops\n• resume   : Open official PDF dossier\n• lokah    : Trigger Cyber Witch swing & Matrix waterfall\n• clear    : Purge terminal display';
         break;
       case 'about':
-        reply = `${PORTFOLIO_DATA.profile.name}\n${PORTFOLIO_DATA.profile.title}\nIntegrated M.Tech Software Engineering, VIT (8.27 CGPA)\nLocation: ${PORTFOLIO_DATA.profile.location}`;
+        reply = `${PORTFOLIO_DATA.profile.name}\n${PORTFOLIO_DATA.profile.title}\nIntegrated M.Tech Software Engineering, VIT Vellore (8.27 CGPA)\nLocation: ${PORTFOLIO_DATA.profile.location}\nEmail: ${PORTFOLIO_DATA.profile.email}`;
         break;
       case 'projects':
         reply = PORTFOLIO_DATA.projects
-          .map((p, i) => `[0${i+1}] ${p.title} (${p.category})\n    Stack: ${p.architecture.join(', ')}\n    Metric: ${p.metrics[0]}`)
+          .map((p, i) => `[0${i+1}] ${p.title} (${p.category.toUpperCase()})\n    Stack: ${p.architecture.join(', ')}\n    Metric: ${p.metrics[0]}\n    Repo: ${p.githubUrl || 'Internal Build'}`)
           .join('\n\n');
         break;
       case 'skills':
-        reply = 'CORE STACK:\n• Languages : Python, Java, TypeScript, C/C++\n• Interface : React, Next.js, Tailwind CSS, Three.js\n• Backend   : FastAPI, PostgreSQL, Docker, Redis\n• Cloud     : AWS (EC2, S3, DynamoDB), CI/CD';
+        reply = 'CORE STACK:\n• Languages : Python, Java, TypeScript, C/C++\n• Backend   : FastAPI, PostgreSQL, Docker, REST & WebSockets\n• Cloud     : AWS (EC2, S3, DynamoDB), GitHub Actions, Vercel\n• Interface : React, Next.js, Tailwind CSS, Three.js';
         break;
       case 'campus':
       case 'radio':
-        reply = 'CAMPUS ACHIEVEMENTS:\n• Gravitas Timeline: Volunteer (24) → Coordinator (25) → Manager (26)\n• VIT Radio 90.8 MHz: RJ SOMU, Advisory Member & Former Vice Chairperson\n• Host of "Campus Quiz ! Can U Answer This ?" (Vox Pop street show)';
+        reply = 'CAMPUS ACHIEVEMENTS:\n• Gravitas Leadership: Volunteer (2024) → Coordinator (2025) → Executive Manager (2026)\n• VIT Radio 90.8 MHz: RJ SOMU, Advisory Member & Former Vice Chairperson\n• Campus Show: Host of "Campus Quiz ! Can U Answer This ?" (Vox Pop)';
         break;
       case 'resume':
         window.open(PORTFOLIO_DATA.profile.resumeUrl, '_blank');
         reply = 'Initiated download protocol: opening Resume.pdf...';
         break;
-      case 'clear':
-        setTerminalHistory([]);
-        setCliInput('');
-        return;
       default:
         reply = `Command not recognized: "${trimmed}". Type "help" to view valid system subroutines.`;
     }
 
-    setTerminalHistory((prev) => [...prev, { cmd: cliInput, output: reply }]);
+    setTerminalHistory((prev) => [...prev, { cmd: cmdText, output: reply }]);
     setCliInput('');
 
-    // Scroll ONLY the internal terminal box, never the page window
+    // Scroll ONLY the internal terminal box smoothly
     setTimeout(() => {
       if (terminalBoxRef.current) {
-        terminalBoxRef.current.scrollTop = terminalBoxRef.current.scrollHeight;
+        terminalBoxRef.current.scrollTo({
+          top: terminalBoxRef.current.scrollHeight,
+          behavior: 'smooth',
+        });
       }
-    }, 50);
+    }, 60);
+  };
+
+  const handleCommand = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!cliInput.trim()) return;
+    executeCommand(cliInput);
   };
 
   const handleQuickCmd = (cmd: string) => {
-    if (cmd === 'lokah') {
-      triggerLokah();
-    } else {
-      setCliInput(cmd);
-    }
+    if (isTyping) return;
+    setIsTyping(true);
+    setExecutingCmd(cmd);
+    playTerminalSound();
+
+    let curr = '';
+    let idx = 0;
+    const interval = setInterval(() => {
+      if (idx < cmd.length) {
+        curr += cmd[idx];
+        setCliInput(curr);
+        idx++;
+      } else {
+        clearInterval(interval);
+        setTimeout(() => {
+          executeCommand(cmd);
+          setIsTyping(false);
+          setExecutingCmd(null);
+        }, 90);
+      }
+    }, 28);
   };
+
+  const quickRoutines = [
+    { cmd: 'help', label: 'help', icon: HelpCircle, desc: 'View all subroutines' },
+    { cmd: 'projects', label: 'projects', icon: FolderGit2, desc: 'Production systems' },
+    { cmd: 'skills', label: 'skills', icon: Cpu, desc: 'Tech stack constellation' },
+    { cmd: 'campus', label: 'campus', icon: Radio, desc: 'Radio & Gravitas leadership' },
+    { cmd: 'resume', label: 'resume', icon: FileText, desc: 'Download CV' },
+    { cmd: 'lokah', label: 'lokah', icon: Zap, desc: 'Cyber Witch overdrive' },
+    { cmd: 'clear', label: 'clear', icon: Trash2, desc: 'Purge console display' },
+  ];
 
   return (
     <section id="terminal" className="relative py-16 sm:py-24 px-4 max-w-5xl mx-auto z-10 w-full overflow-hidden">
@@ -162,7 +236,7 @@ export default function InteractiveTerminal() {
       <div className="flex flex-col items-center text-center mb-10 sm:mb-12">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-400 text-xs font-mono tracking-widest mb-3">
           <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping" />
-          <span>SYSTEM CONSOLE // THE COMMAND DECK</span>
+          <span>CHAPTER 04 // THE COMMAND DECK</span>
         </div>
         <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight font-mono">
           Interactive Architecture Terminal
@@ -344,23 +418,40 @@ export default function InteractiveTerminal() {
       </div>
 
       {/* Quick Interactive Command Pills */}
-      <div className="mt-4 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-xs font-mono">
-        <span className="text-slate-500 text-[11px] mr-1">QUICK QUERY:</span>
-        {['help', 'projects', 'skills', 'campus', 'resume', 'lokah', 'clear'].map((cmd) => (
-          <button
-            key={cmd}
-            type="button"
-            onClick={() => handleQuickCmd(cmd)}
-            className={`px-2.5 py-1 rounded text-[11px] transition-all cursor-pointer flex items-center gap-1 ${
-              cmd === 'lokah'
-                ? 'bg-cyan-500/20 border border-cyan-400 text-cyan-300 font-bold hover:bg-cyan-400 hover:text-black shadow-[0_0_12px_rgba(0,240,255,0.4)]'
-                : 'bg-slate-900/90 border border-cyan-500/20 text-cyan-400 hover:border-cyan-400 hover:bg-cyan-950/40'
-            }`}
-          >
-            {cmd === 'lokah' && <Sparkles className="w-3 h-3 text-cyan-300 animate-spin" />}
-            <span>{cmd}</span>
-          </button>
-        ))}
+      <div className="mt-5 flex flex-col items-center gap-2.5">
+        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 text-xs font-mono">
+          <span className="text-slate-400 text-[11px] mr-1 flex items-center gap-1 font-semibold">
+            <Play className="w-3 h-3 text-cyan-400 fill-cyan-400 animate-pulse" />
+            CLICK ROUTINE TO RUN:
+          </span>
+          {quickRoutines.map((routine) => {
+            const Icon = routine.icon;
+            const isRunning = executingCmd === routine.cmd;
+            return (
+              <button
+                key={routine.cmd}
+                type="button"
+                disabled={isTyping}
+                onClick={() => handleQuickCmd(routine.cmd)}
+                className={`group px-3 py-1.5 rounded-lg text-xs transition-all duration-200 cursor-pointer flex items-center gap-1.5 font-mono ${
+                  isRunning
+                    ? 'bg-cyan-400 text-black font-bold shadow-[0_0_20px_rgba(0,240,255,0.8)] scale-105'
+                    : routine.cmd === 'lokah'
+                    ? 'bg-cyan-500/20 border border-cyan-400 text-cyan-300 font-bold hover:bg-cyan-400 hover:text-black shadow-[0_0_12px_rgba(0,240,255,0.3)] hover:scale-105'
+                    : 'bg-slate-900/90 border border-cyan-500/25 text-cyan-400 hover:border-cyan-400 hover:bg-cyan-950/60 hover:text-white hover:scale-105 shadow-sm'
+                } ${isTyping && !isRunning ? 'opacity-50 cursor-not-allowed' : ''}`}
+                title={routine.desc}
+              >
+                <Icon className={`w-3.5 h-3.5 ${routine.cmd === 'lokah' ? 'animate-pulse text-amber-300' : 'group-hover:scale-110'} transition-transform`} />
+                <span>{routine.label}</span>
+                {isRunning && <span className="w-1.5 h-1.5 rounded-full bg-black animate-ping" />}
+              </button>
+            );
+          })}
+        </div>
+        <p className="text-[10px] text-slate-500 font-mono tracking-wider">
+          One-click interactive execution • Simulated typewriter stream with audio telemetry
+        </p>
       </div>
 
     </section>
